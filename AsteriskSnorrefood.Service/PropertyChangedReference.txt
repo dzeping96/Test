@@ -1,0 +1,24 @@
+﻿   public partial class SalesOrderDetail : INotifyPropertyChanged
+    {
+         
+       /// <remarks/>
+        public bool Carton_Label_Printed {
+            get {
+                return this.carton_Label_PrintedField;
+            }
+            set {
+                this.carton_Label_PrintedField = value;
+                OnPropertyChanged("Carton_Label_Printed");
+            }
+        }
+
+        public event PropertyChangedEventHandler PropertyChanged;
+        protected void OnPropertyChanged(string name)
+        {
+            PropertyChangedEventHandler handler = PropertyChanged;
+            if (handler != null)
+            {
+                handler(this, new PropertyChangedEventArgs(name));
+            }
+        }
+    }

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<definitions xmlns:tns="urn:microsoft-dynamics-schemas/codeunit/WS_CU_AIO_Mgt" targetNamespace="urn:microsoft-dynamics-schemas/codeunit/WS_CU_AIO_Mgt" xmlns="http://schemas.xmlsoap.org/wsdl/">
+  <types>
+    <schema elementFormDefault="qualified" targetNamespace="urn:microsoft-dynamics-schemas/codeunit/WS_CU_AIO_Mgt" xmlns="http://www.w3.org/2001/XMLSchema">
+      <element name="VerifyCarton">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="pPackingListNo" type="string" />
+            <element minOccurs="1" maxOccurs="1" name="pPalletNo" type="int" />
+            <element minOccurs="1" maxOccurs="1" name="pCartonNo" type="string" />
+            <element minOccurs="1" maxOccurs="1" name="pPickedbypallet" type="boolean" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="VerifyCarton_Result">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="return_value" type="boolean" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="CreatePackingPallet">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="pPackingListNo" type="string" />
+            <element minOccurs="1" maxOccurs="1" name="pPalletNo" type="int" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="CreatePackingPallet_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+    </schema>
+  </types>
+  <message name="VerifyCarton">
+    <part name="parameters" element="tns:VerifyCarton" />
+  </message>
+  <message name="VerifyCarton_Result">
+    <part name="parameters" element="tns:VerifyCarton_Result" />
+  </message>
+  <message name="CreatePackingPallet">
+    <part name="parameters" element="tns:CreatePackingPallet" />
+  </message>
+  <message name="CreatePackingPallet_Result">
+    <part name="parameters" element="tns:CreatePackingPallet_Result" />
+  </message>
+  <portType name="WS_CU_AIO_Mgt_Port">
+    <operation name="VerifyCarton">
+      <input name="VerifyCarton" message="tns:VerifyCarton" />
+      <output name="VerifyCarton_Result" message="tns:VerifyCarton_Result" />
+    </operation>
+    <operation name="CreatePackingPallet">
+      <input name="CreatePackingPallet" message="tns:CreatePackingPallet" />
+      <output name="CreatePackingPallet_Result" message="tns:CreatePackingPallet_Result" />
+    </operation>
+  </portType>
+  <binding name="WS_CU_AIO_Mgt_Binding" type="tns:WS_CU_AIO_Mgt_Port">
+    <binding transport="http://schemas.xmlsoap.org/soap/http" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+    <operation name="VerifyCarton">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_CU_AIO_Mgt:VerifyCarton" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="VerifyCarton">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="VerifyCarton_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="CreatePackingPallet">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_CU_AIO_Mgt:CreatePackingPallet" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="CreatePackingPallet">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="CreatePackingPallet_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+  </binding>
+  <service name="WS_CU_AIO_Mgt">
+    <port name="WS_CU_AIO_Mgt_Port" binding="tns:WS_CU_AIO_Mgt_Binding">
+      <address location="http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Codeunit/WS_CU_AIO_Mgt" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+    </port>
+  </service>
+</definitions>

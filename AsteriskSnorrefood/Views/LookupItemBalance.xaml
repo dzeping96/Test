@@ -1,0 +1,68 @@
+﻿<UserControl x:Class="AsteriskSnorreFood.Views.LookupItemBalance"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:dx="http://schemas.devexpress.com/winfx/2008/xaml/core"
+             xmlns:dxd="http://schemas.devexpress.com/winfx/2008/xaml/docking"
+             xmlns:dxg="http://schemas.devexpress.com/winfx/2008/xaml/grid"
+             xmlns:dxwui="http://schemas.devexpress.com/winfx/2008/xaml/windowsui"  
+             xmlns:dxlc="http://schemas.devexpress.com/winfx/2008/xaml/layoutcontrol"
+             mc:Ignorable="d"
+             d:DesignHeight="300" d:DesignWidth="300">
+
+    <!--<UserControl.CommandBindings>
+        <CommandBinding Command="Close" Executed="OnCloseExecuted" />
+    </UserControl.CommandBindings>
+    <UserControl.InputBindings>
+        <KeyBinding Command="Close" Key="Esc" />
+    </UserControl.InputBindings>-->
+
+    <dx:LoadingDecorator>
+        <dxd:DockLayoutManager FocusManager.FocusedElement="{Binding ElementName=RemarksTextBox}" AllowDrop="False" AllowAeroSnap="False" AllowCustomization="False" AllowDockItemRename="False"
+                           AllowDocumentSelector="False" AllowLayoutItemRename="False" AllowMergingAutoHidePanels="False"   > 
+            <dxd:LayoutGroup HorizontalAlignment="Stretch">
+                <dxd:LayoutGroup Orientation="Vertical" >
+                    <dxd:LayoutGroup Orientation="Vertical" ItemHeight="10*" AllowDrag="False"  >
+                        <dxd:LayoutPanel AllowSizing="False" ItemHeight="7*"  ShowCaption="False"   ShowBorder="False"   ShowCloseButton="False"  ShowCollapseButton="False" ShowPinButton="False">
+                            <dxg:GridControl x:Name="gcItems"     AllowLiveDataShaping="True"   ItemsSource="{Binding Lines}" ShowBorder="False"   >
+                                <dxg:GridControl.Columns>
+                                    <dxg:GridColumn  AllowColumnFiltering="False"  AllowFocus="False" FieldName="ReceiptDate"   Header="ReceiptDate" />
+                                    <dxg:GridColumn  AllowColumnFiltering="False" FixedWidth="True" Width="200" AllowFocus="False" FieldName="PO_No"   Header="PO No." /> 
+                                    <dxg:GridColumn  AllowColumnFiltering="False"  AllowFocus="False" FieldName="VendorName"   Header="Vendor" />
+                                    <dxg:GridColumn  AllowColumnFiltering="False"   AllowFocus="False"  Width="100"  FieldName="Qty"   Header="Qty"> 
+                                        <dxg:GridColumn.DisplayTemplate>
+                                            <ControlTemplate>
+                                                <Grid>
+                                                    <TextBlock  HorizontalAlignment="Right"   Padding="15, 5,3, 5" Text="{Binding RowData.Row.Qty, StringFormat={}{0:0.000}}"/> 
+                                                </Grid>
+                                            </ControlTemplate>
+                                        </dxg:GridColumn.DisplayTemplate>
+                                    </dxg:GridColumn>
+
+                                    <dxg:GridColumn AllowColumnFiltering="False" FixedWidth="True" Width="50" FieldName="" HorizontalHeaderContentAlignment="Center"  >
+                                        <dxg:GridColumn.CellTemplate>
+                                            <DataTemplate>
+                                                <Button   Padding="0,0,0,0" Click="Button_Click" >
+                                                    <StackPanel Orientation="Horizontal">
+                                                        <Image Source="{dx:DXImage Image=Apply_32x32.png}"  Stretch="None"/>
+                                                    </StackPanel>
+                                                </Button>
+                                            </DataTemplate>
+                                        </dxg:GridColumn.CellTemplate>
+                                    </dxg:GridColumn>
+                                </dxg:GridControl.Columns>
+                                <dxg:GridControl.View >
+                                    <dxg:TableView AllowEditing="False"    ShowTotalSummary="False"    AllowSorting="False" AutoWidth="True" ShowIndicator="False"  ShowGroupPanel="False"   >
+                                    </dxg:TableView>
+                                </dxg:GridControl.View>
+                            </dxg:GridControl>
+                        </dxd:LayoutPanel> 
+                    </dxd:LayoutGroup>
+                </dxd:LayoutGroup>
+
+            </dxd:LayoutGroup>
+
+        </dxd:DockLayoutManager>
+    </dx:LoadingDecorator>
+</UserControl>

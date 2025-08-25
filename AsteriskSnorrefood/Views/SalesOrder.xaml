@@ -1,0 +1,269 @@
+﻿<UserControl
+    x:Class="AsteriskSnorreFood.Views.SalesOrder"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="clr-namespace:AsteriskSnorreFood"
+    xmlns:dx="http://schemas.devexpress.com/winfx/2008/xaml/core"
+    xmlns:dxd="http://schemas.devexpress.com/winfx/2008/xaml/docking"
+    xmlns:dxe="http://schemas.devexpress.com/winfx/2008/xaml/editors"
+    xmlns:dxg="http://schemas.devexpress.com/winfx/2008/xaml/grid"
+    xmlns:collections="clr-namespace:System.Collections;assembly=mscorlib"
+    xmlns:sys="clr-namespace:System;assembly=mscorlib"
+    xmlns:dxnb="http://schemas.devexpress.com/winfx/2008/xaml/navbar" 
+    xmlns:dxlc="http://schemas.devexpress.com/winfx/2008/xaml/layoutcontrol"
+    xmlns:dxmvvm="http://schemas.devexpress.com/winfx/2008/xaml/mvvm"  
+     xmlns:viewmodel="clr-namespace:AsteriskSnorreFood.ViewModels"
+    xmlns:dxwui="http://schemas.devexpress.com/winfx/2008/xaml/windowsui"
+    xmlns:dxgt="http://schemas.devexpress.com/winfx/2008/xaml/grid/themekeys"
+    xmlns:View="clr-namespace:AsteriskSnorreFood.Views"  
+    xmlns:converter="clr-namespace:AsteriskSnorreFood.Converter" 
+    DataContext="{dxmvvm:ViewModelSource viewmodel:SalesOrderViewModel}"  
+    SnapsToDevicePixels="True" UseLayoutRounding="True" Loaded="UserControl_Loaded" 
+    >
+
+    <UserControl.Resources>
+        <BooleanToVisibilityConverter x:Key="booleanToVisibilityConverter" />
+        <converter:BooleanToColorConverter x:Key="BooleanToColorConverter"  />
+        <converter:ProductionPrintLineConverter  x:Key="ProductionPrintLineConverter" />
+        <converter:RowSerialNoConverter  x:Key="RowSerialNoConverter" />
+    </UserControl.Resources>
+
+
+    <dxmvvm:Interaction.Behaviors>
+        <dx:DialogService DialogWindowStartupLocation="CenterOwner"  x:Name="RemarksDialogService"  >
+            <dx:DialogService.ViewTemplate>
+                <DataTemplate>
+                    <View:Remarks />
+                </DataTemplate>
+            </dx:DialogService.ViewTemplate>
+            <dx:DialogService.DialogStyle>
+                <Style TargetType="dx:DXDialogWindow">
+                    <Setter Property="WindowStyle" Value="ToolWindow" />
+                    <Setter Property="ResizeMode" Value="NoResize" />
+                    <Setter Property="dxmvvm:Interaction.BehaviorsTemplate">
+                        <Setter.Value>
+                            <DataTemplate>
+                                <ContentControl>
+                                    <View:CloseByEscapeBehavior />
+                                </ContentControl>
+                            </DataTemplate>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+            </dx:DialogService.DialogStyle>
+        </dx:DialogService>
+    </dxmvvm:Interaction.Behaviors>
+
+
+    <dxd:DockLayoutManager >
+
+        <dxd:LayoutGroup HorizontalAlignment="Stretch">
+            <dxd:LayoutGroup Orientation="Vertical" >
+                <dxd:LayoutGroup Orientation="Horizontal"  ItemHeight="16*"  >
+
+                    <dxd:LayoutPanel ItemWidth="4*" Caption="Orders" ShowBorder="False" ShowCaption="True" ShowCollapseButton="False" ShowPinButton="False" ShowCloseButton="False" Padding="0,0,0,0"   >
+                        <dxlc:LayoutControl  Orientation="Vertical"    View="GroupBox"  Padding="0,0,0,0"  >
+                            <dxmvvm:Interaction.Behaviors>
+                                <dxmvvm:EventToCommand Event="{x:Static Binding.SourceUpdatedEvent}" Command="{Binding UpdateCommand}" />
+                            </dxmvvm:Interaction.Behaviors>
+
+                            <dxlc:LayoutGroup   View="Group" Orientation="Vertical" Height="45" Padding="0" dxlc:LayoutControl.AllowHorizontalSizing="True">
+                                <dxe:SearchControl x:Name="searchControl"  SearchText="{Binding SearchText, UpdateSourceTrigger=PropertyChanged, NotifyOnSourceUpdated=True , Mode=TwoWay}"  MRULength="0"   Margin="2"  HorizontalAlignment="Stretch"  FilterCondition="Contains"   FilterByColumnsMode="Custom" >
+                                    <dxe:SearchControl.ColumnProvider>
+                                        <dxe:SelectorEditColumnProvider>
+                                            <dxe:SelectorEditColumnProvider.CustomColumns>
+                                                <sys:String>No</sys:String> 
+                                            </dxe:SelectorEditColumnProvider.CustomColumns>
+                                        </dxe:SelectorEditColumnProvider>
+                                    </dxe:SearchControl.ColumnProvider> 
+                                </dxe:SearchControl>
+                                
+                            </dxlc:LayoutGroup>
+                            <dxlc:LayoutGroup   View="Group" Orientation="Vertical" Height="45" Padding="0" dxlc:LayoutControl.AllowHorizontalSizing="True">
+                                <dxe:ComboBoxEdit     ItemsSource="{Binding Locations}"  ClearSelectionOnBackspace="True"
+                                EditValue="{Binding SelectedLocation, NotifyOnSourceUpdated=True, ValidatesOnDataErrors=True, UpdateSourceTrigger=PropertyChanged}"  HorizontalAlignment="Stretch" 
+                                VerticalAlignment="Top" DisplayMember="Code" ValueMember="Code"   >
+                                    <dxmvvm:Interaction.Triggers>
+                                        <dxmvvm:EventToCommand EventName="SelectedIndexChanged"  Command="{Binding RefreshCommand}"    />
+                                    </dxmvvm:Interaction.Triggers>
+                                </dxe:ComboBoxEdit>
+                            </dxlc:LayoutGroup>
+
+
+                            <dxlc:LayoutGroup    Header="Picking List" View="GroupBox" Orientation="Vertical"  VerticalAlignment="Stretch"  dxlc:LayoutControl.AllowHorizontalSizing="True">
+
+                                <dxg:GridControl x:Name="gvOrderLines"     FilterCriteria="{Binding FilterCriteria, ElementName=searchControl}" SelectedItemChanged="gvOrderLines_SelectedItemChanged"  ItemsSource="{Binding Headers}" ShowBorder="False">
+                                    <dxg:GridControl.Columns>
+                                        <dxg:GridColumn AllowFocus="False">
+                                            <dxg:GridColumn.DisplayTemplate>
+                                                <ControlTemplate>
+                                                    <StackPanel>
+                                                        <Label>
+                                                            <TextBlock  HorizontalAlignment="Left">
+                                                                <TextBlock.Text>
+                                                                    <MultiBinding StringFormat="{}{0}  {1}/{2} - {3}">
+                                                                        <Binding Path="RowData.Row.Shipment_Date_Display"/>
+                                                                        <Binding Path="RowData.Row.DocumentType"/>
+                                                                        <Binding Path="RowData.Row.No"/>
+                                                                        <Binding Path="RowData.Row.Ship_to_Name"/> 
+                                                                    </MultiBinding>
+                                                                </TextBlock.Text>
+                                                            </TextBlock>
+                                                        </Label>
+                                                        <Label>
+                                                            <TextBlock  HorizontalAlignment="Left">
+                                                                <TextBlock.Text>
+                                                                    <MultiBinding StringFormat="{}{0}">
+                                                                        <Binding Path="RowData.Row.Bill_to_Name"/>
+                                                                    </MultiBinding>
+                                                                </TextBlock.Text>
+                                                            </TextBlock>
+                                                        </Label>
+                                                    </StackPanel>
+                                                </ControlTemplate>
+                                            </dxg:GridColumn.DisplayTemplate>
+                                        </dxg:GridColumn>
+                                    </dxg:GridControl.Columns>
+                                    <dxg:GridControl.View >
+                                        <dxg:TableView AllowEditing="False" ShowFilterPanelMode="Never"  FocusedRow="{Binding SelectedHeader , Mode=TwoWay}" AutoWidth="True" ShowIndicator="False"  ShowGroupPanel="False" ShowColumnHeaders="False" />
+                                    </dxg:GridControl.View>
+                                </dxg:GridControl>
+
+                                <dxlc:LayoutGroup.GroupBoxStyle>
+                                    <Style TargetType="dxlc:GroupBox">
+                                        <Setter Property="TitleVisibility" Value="Collapsed" />
+                                    </Style>
+                                </dxlc:LayoutGroup.GroupBoxStyle>
+                            </dxlc:LayoutGroup>
+                            <dxlc:LayoutGroup    View="Group" Orientation="Horizontal"    dxlc:LayoutControl.AllowHorizontalSizing="True">
+                                <dxwui:AppBar DockPanel.Dock="Bottom"  HideMode="AlwaysVisible">
+                                    <dxwui:AppBarButton Label="Refresh"      Command="{Binding RefreshCommand}"  
+                                    Glyph="{dx:DXImageGrayscale Image=Refresh_32x32.png}"  
+                                    IsEllipseEnabled="False" AllowGlyphTheming="True" GlyphStretch="None" HorizontalAlignment="Center" />
+                                </dxwui:AppBar>
+                                <dxwui:AppBar DockPanel.Dock="Bottom"  HideMode="AlwaysVisible">
+                                    <dxwui:AppBarButton Label="Completed"  IsEnabled="{Binding EnableCompleted, UpdateSourceTrigger=PropertyChanged, NotifyOnSourceUpdated=True}"    Command="{Binding CompletedCommand}"  
+                                    Glyph="{dx:DXImageGrayscale Image=Apply_32x32.png}"  
+                                    IsEllipseEnabled="False" AllowGlyphTheming="True" GlyphStretch="None" HorizontalAlignment="Center" />
+                                </dxwui:AppBar>
+                            </dxlc:LayoutGroup>
+                        </dxlc:LayoutControl>
+                    </dxd:LayoutPanel>
+
+                    <dxd:LayoutPanel  ItemWidth="5*"  Caption="{Binding SelectedHeader.No}" ShowBorder="False"   ShowCloseButton="False"  ShowCollapseButton="False" ShowPinButton="False">
+                        <dxlc:LayoutControl  Orientation="Vertical"    View="GroupBox"  Padding="10,0,10,0"  >
+                            <dxmvvm:Interaction.Behaviors>
+                                <dxmvvm:EventToCommand Event="{x:Static Binding.SourceUpdatedEvent}" Command="{Binding UpdateCommand}" />
+                            </dxmvvm:Interaction.Behaviors>
+
+                            <dxlc:LayoutGroup Header="{Binding SelectedHeader.No}"   View="GroupBox" Orientation="Vertical" VerticalAlignment="Stretch"   dxlc:LayoutControl.AllowHorizontalSizing="True">
+                                <dxg:GridControl x:Name="gcPackaging"     AllowLiveDataShaping="True"   ItemsSource="{Binding Lines}" ShowBorder="False"   >
+                                    <dxg:GridControl.Columns>
+                                        <dxg:GridColumn  AllowColumnFiltering="False"  FixedWidth="True" Width="90" AllowFocus="False" FieldName="Line_No"   Header="Line No." >
+                                            <dxg:GridColumn.EditSettings>
+                                                <dxe:TextEditSettings VerticalContentAlignment="Top"/>
+                                            </dxg:GridColumn.EditSettings>
+                                        </dxg:GridColumn>
+                                        <dxg:GridColumn  AllowColumnFiltering="False"  AllowFocus="False"  Width="60"  FieldName="No"   Header="Item" >
+                                            <dxg:GridColumn.EditSettings>
+                                                <dxe:TextEditSettings VerticalContentAlignment="Top"/>
+                                            </dxg:GridColumn.EditSettings>
+                                        </dxg:GridColumn>
+                                        <dxg:GridColumn  AllowColumnFiltering="False"  AllowFocus="False" FieldName="Description"   Header="Description" >
+                                            <dxg:GridColumn.EditSettings>
+                                                <dxe:TextEditSettings VerticalContentAlignment="Top"/>
+                                            </dxg:GridColumn.EditSettings>
+                                            <dxg:GridColumn.CellTemplate>
+                                                <DataTemplate>
+                                                    <StackPanel>
+                                                        <TextBlock TextAlignment="Left" Text="{Binding RowData.Row.Description}" Padding="5,0,5,0" >
+                                                        </TextBlock>
+                                                        <TextBlock TextAlignment="Left" FontSize="11" TextWrapping="Wrap" Text="{Binding RowData.Row.Remark_for_Warehouse}" Padding="5,0,5,0" >
+                                                        </TextBlock>
+                                                    </StackPanel>
+                                                </DataTemplate>
+                                            </dxg:GridColumn.CellTemplate>
+                                        </dxg:GridColumn>
+                                        <dxg:GridColumn  AllowColumnFiltering="False" FixedWidth="True" Width="100"    AllowFocus="False" FieldName="Quantity"   Header="Qty" >
+                                            <dxg:GridColumn.EditSettings>
+                                                <dxe:TextEditSettings VerticalContentAlignment="Top"/>
+                                            </dxg:GridColumn.EditSettings>
+                                            <dxg:GridColumn.CellTemplate>
+                                                <DataTemplate>
+                                                    <TextBlock TextAlignment="Right" Padding="0,0,5,0" >
+                                                        <TextBlock.Text>
+                                                            <MultiBinding StringFormat="{}{0}-{1}">
+                                                                <Binding Path="RowData.Row.Quantity"/>
+                                                                <Binding Path="RowData.Row.Unit_of_Measure"/>
+                                                            </MultiBinding>
+                                                        </TextBlock.Text>
+                                                    </TextBlock>
+                                                </DataTemplate>
+                                            </dxg:GridColumn.CellTemplate>
+                                        </dxg:GridColumn>
+                                        <dxg:GridColumn  AllowColumnFiltering="False"  AllowFocus="False"  Width="60"  FieldName="ActionRequired"   Header="Action">
+                                            <dxg:GridColumn.EditSettings>
+                                                <dxe:TextEditSettings VerticalContentAlignment="Top"/>
+                                            </dxg:GridColumn.EditSettings>
+                                        </dxg:GridColumn>
+                                    </dxg:GridControl.Columns>
+                                    <dxg:GridControl.View >
+                                        <dxg:TableView AllowEditing="False"    ShowTotalSummary="False"    AllowSorting="False" AutoWidth="True" ShowIndicator="False"  ShowGroupPanel="False" FocusedRow="{Binding SelectedDetail , Mode=TwoWay}"   >
+                                        </dxg:TableView>
+                                    </dxg:GridControl.View>
+                                </dxg:GridControl>
+                                <dxlc:LayoutGroup.GroupBoxStyle>
+                                    <Style TargetType="dxlc:GroupBox">
+                                        <Setter Property="TitleVisibility" Value="Collapsed" />
+                                    </Style>
+                                </dxlc:LayoutGroup.GroupBoxStyle>
+                            </dxlc:LayoutGroup>
+
+                            <dxlc:LayoutGroup    View="Group" Orientation="Horizontal"    dxlc:LayoutControl.AllowHorizontalSizing="True">
+                                <!--<dxwui:AppBar DockPanel.Dock="Bottom"  HideMode="AlwaysVisible" IsEnabled="{Binding EnableFresh, UpdateSourceTrigger=PropertyChanged, NotifyOnSourceUpdated=True}" >
+                                    <dxwui:AppBarButton Label="Fresh"        Command="{Binding FreshCommand}" 
+                                    Glyph="{dx:DXImageGrayscale Image=Forward_32x32.png}"  
+                                    IsEllipseEnabled="False" AllowGlyphTheming="True" GlyphStretch="None" HorizontalAlignment="Center" />
+                                </dxwui:AppBar>-->
+                                <dxwui:AppBar DockPanel.Dock="Bottom" Background="Navy"  IsEnabled="{Binding EnableDelivery, UpdateSourceTrigger=PropertyChanged, NotifyOnSourceUpdated=True}" HideMode="AlwaysVisible">
+                                    <dxwui:AppBarButton  Label="To Weigh"      Command="{Binding DeliveryCommand}"  
+                                    Glyph="{dx:DXImageGrayscale Image=Forward_32x32.png}"  
+                                    IsEllipseEnabled="False" AllowGlyphTheming="True" GlyphStretch="None" HorizontalAlignment="Center" />
+                                </dxwui:AppBar>
+                                <dxwui:AppBar DockPanel.Dock="Bottom"  IsEnabled="{Binding EnablePick, UpdateSourceTrigger=PropertyChanged, NotifyOnSourceUpdated=True}" HideMode="AlwaysVisible">
+                                    <dxwui:AppBarButton Label="To Pick"      Command="{Binding PickCommand}"  
+                                    Glyph="{dx:DXImageGrayscale Image=Forward_32x32.png}"  
+                                    IsEllipseEnabled="False" AllowGlyphTheming="True" GlyphStretch="None" HorizontalAlignment="Center" />
+                                </dxwui:AppBar>
+                                <dxwui:AppBar DockPanel.Dock="Bottom"  IsEnabled="{Binding EnableScan, UpdateSourceTrigger=PropertyChanged, NotifyOnSourceUpdated=True}" HideMode="AlwaysVisible">
+                                    <dxwui:AppBarButton Label="To Scan"      Command="{Binding ScanCommand}"  
+                                    Glyph="{dx:DXImageGrayscale Image=Forward_32x32.png}"  
+                                    IsEllipseEnabled="False" AllowGlyphTheming="True" GlyphStretch="None" HorizontalAlignment="Center" />
+                                </dxwui:AppBar>
+                            </dxlc:LayoutGroup>
+                        </dxlc:LayoutControl>
+                    </dxd:LayoutPanel>
+                </dxd:LayoutGroup>
+                <dxd:LayoutGroup Orientation="Vertical"   ItemHeight="1*" >
+                    <dxd:LayoutPanel ItemWidth="*" Caption="User Info"  ShowCloseButton="False" ShowCaption="False"  ShowCollapseButton="False" ShowPinButton="False">
+                        <Grid HorizontalAlignment="Stretch" VerticalAlignment="Center">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="1*" />
+                                <ColumnDefinition Width="1*" />
+                                <ColumnDefinition Width="1*" />
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="*" />
+                            </Grid.RowDefinitions>
+                            <TextBlock  HorizontalAlignment="Left"   Padding="15, 5,3, 5"  Text="{Binding UserInfo}"/>
+                            <TextBlock   Grid.Column="1" Padding="3, 5, 15, 5"  Text="{Binding CurrentStation}"/>
+                            <TextBlock   Grid.Column="2" HorizontalAlignment="Right"  Padding="3, 5, 15, 5" Text="{Binding Path=TimeNow,Mode=TwoWay}"/>
+                        </Grid>
+                    </dxd:LayoutPanel>
+                </dxd:LayoutGroup>
+            </dxd:LayoutGroup>
+
+        </dxd:LayoutGroup>
+
+    </dxd:DockLayoutManager>
+</UserControl>

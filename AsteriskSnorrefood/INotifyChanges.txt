@@ -1,0 +1,476 @@
+﻿FF8cb6f0 === 515151
+FF5292e9 ====333333
+FF448ff6  ===3C3C3C
+FFb6cff1  == 666666
+FF679fea== 6F6F6F
+
+
+
+ public partial class SalesOrderDetail : INotifyPropertyChanged
+    {
+        
+        private string keyField;
+        
+        private Document_Type document_TypeField;
+        
+        private bool document_TypeFieldSpecified;
+        
+        private string sell_to_Customer_NoField;
+        
+        private string document_NoField;
+        
+        private int line_NoField;
+        
+        private bool line_NoFieldSpecified;
+        
+        private Type typeField;
+        
+        private bool typeFieldSpecified;
+        
+        private string noField;
+        
+        private string location_CodeField;
+        
+        private int sales_Line_Line_NoField;
+        
+        private bool sales_Line_Line_NoFieldSpecified;
+        
+        private string descriptionField;
+        
+        private string description_2Field;
+        
+        private string unit_of_MeasureField;
+        
+        private decimal quantityField;
+        
+        private bool quantityFieldSpecified;
+        
+        private bool label_PrintedField;
+        
+        private bool label_PrintedFieldSpecified;
+        
+        private decimal avg_QtyField;
+        
+        private bool avg_QtyFieldSpecified;
+        
+        private string customer_NameField;
+        
+        private System.DateTime production_DateField;
+        
+        private bool production_DateFieldSpecified;
+        
+        private System.DateTime best_BeforeField;
+        
+        private bool best_BeforeFieldSpecified;
+        
+        private string batch_NoField;
+        
+        private bool carton_Label_PrintedField;
+        
+        private bool carton_Label_PrintedFieldSpecified;
+        
+        private string carton_IdField;
+        
+        /// <remarks/>
+        public string Key {
+            get {
+                return this.keyField;
+            }
+            set {
+                this.keyField = value;
+            }
+        }
+        
+        /// <remarks/>
+        public Document_Type Document_Type {
+            get {
+                return this.document_TypeField;
+            }
+            set {
+                this.document_TypeField = value;
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool Document_TypeSpecified {
+            get {
+                return this.document_TypeFieldSpecified;
+            }
+            set {
+                this.document_TypeFieldSpecified = value;
+            }
+        }
+        
+        /// <remarks/>
+        public string Sell_to_Customer_No {
+            get {
+                return this.sell_to_Customer_NoField;
+            }
+            set {
+                this.sell_to_Customer_NoField = value;
+            }
+        }
+        
+        /// <remarks/>
+        public string Document_No {
+            get {
+                return this.document_NoField;
+            }
+            set {
+                this.document_NoField = value;
+            }
+        }
+        
+        /// <remarks/>
+        public int Line_No {
+            get {
+                return this.line_NoField;
+            }
+            set {
+                this.line_NoField = value;
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool Line_NoSpecified {
+            get {
+                return this.line_NoFieldSpecified;
+            }
+            set {
+                this.line_NoFieldSpecified = value;
+            }
+        }
+        
+        /// <remarks/>
+        public Type Type {
+            get {
+                return this.typeField;
+            }
+            set {
+                this.typeField = value;
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool TypeSpecified {
+            get {
+                return this.typeFieldSpecified;
+            }
+            set {
+                this.typeFieldSpecified = value;
+            }
+        }
+        
+        /// <remarks/>
+        public string No {
+            get {
+                return this.noField;
+            }
+            set {
+                this.noField = value;
+            }
+        }
+        
+        /// <remarks/>
+        public string Location_Code {
+            get {
+                return this.location_CodeField;
+            }
+            set {
+                this.location_CodeField = value;
+            }
+        }
+        
+        /// <remarks/>
+        public int Sales_Line_Line_No {
+            get {
+                return this.sales_Line_Line_NoField;
+            }
+            set {
+                this.sales_Line_Line_NoField = value;
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool Sales_Line_Line_NoSpecified {
+            get {
+                return this.sales_Line_Line_NoFieldSpecified;
+            }
+            set {
+                this.sales_Line_Line_NoFieldSpecified = value;
+            }
+        }
+        
+        /// <remarks/>
+        public string Description {
+            get {
+                return this.descriptionField;
+            }
+            set {
+                this.descriptionField = value;
+            }
+        }
+        
+        /// <remarks/>
+        public string Description_2 {
+            get {
+                return this.description_2Field;
+            }
+            set {
+                this.description_2Field = value;
+            }
+        }
+        
+        /// <remarks/>
+        public string Unit_of_Measure {
+            get {
+                return this.unit_of_MeasureField;
+            }
+            set {
+                this.unit_of_MeasureField = value;
+            }
+        }
+        
+        /// <remarks/>
+        public decimal Quantity {
+            get {
+                return this.quantityField;
+            }
+            set {
+                this.quantityField = value;
+                OnPropertyChanged("Quantity");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool QuantitySpecified {
+            get {
+                return this.quantityFieldSpecified;
+            }
+            set {
+                this.quantityFieldSpecified = value;
+            }
+        }
+        
+        /// <remarks/>
+        public bool Label_Printed {
+            get {
+                return this.label_PrintedField;
+            }
+            set {
+                this.label_PrintedField = value;
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool Label_PrintedSpecified {
+            get {
+                return this.label_PrintedFieldSpecified;
+            }
+            set {
+                this.label_PrintedFieldSpecified = value;
+            }
+        }
+        
+        /// <remarks/>
+        public decimal Avg_Qty {
+            get {
+                return this.avg_QtyField;
+            }
+            set {
+                this.avg_QtyField = value;
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool Avg_QtySpecified {
+            get {
+                return this.avg_QtyFieldSpecified;
+            }
+            set {
+                this.avg_QtyFieldSpecified = value;
+            }
+        }
+        
+        /// <remarks/>
+        public string Customer_Name {
+            get {
+                return this.customer_NameField;
+            }
+            set {
+                this.customer_NameField = value;
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(DataType="date")]
+        public System.DateTime Production_Date {
+            get {
+                return this.production_DateField;
+            }
+            set {
+                this.production_DateField = value;
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool Production_DateSpecified {
+            get {
+                return this.production_DateFieldSpecified;
+            }
+            set {
+                this.production_DateFieldSpecified = value;
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(DataType="date")]
+        public System.DateTime Best_Before {
+            get {
+                return this.best_BeforeField;
+            }
+            set {
+                this.best_BeforeField = value;
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool Best_BeforeSpecified {
+            get {
+                return this.best_BeforeFieldSpecified;
+            }
+            set {
+                this.best_BeforeFieldSpecified = value;
+            }
+        }
+        
+        /// <remarks/>
+        public string Batch_No {
+            get {
+                return this.batch_NoField;
+            }
+            set {
+                this.batch_NoField = value;
+            }
+        }
+        
+        /// <remarks/>
+        public bool Carton_Label_Printed {
+            get {
+                return this.carton_Label_PrintedField;
+            }
+            set {
+                this.carton_Label_PrintedField = value;
+                OnPropertyChanged("Carton_Label_Printed");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool Carton_Label_PrintedSpecified {
+            get {
+                return this.carton_Label_PrintedFieldSpecified;
+            }
+            set {
+                this.carton_Label_PrintedFieldSpecified = value;
+              
+            }
+        }
+        
+        /// <remarks/>
+        public string Carton_Id {
+            get {
+                return this.carton_IdField;
+            }
+            set {
+                this.carton_IdField = value;
+                OnPropertyChanged("Carton_Id");
+            }
+        }
+
+        public event PropertyChangedEventHandler PropertyChanged;
+        protected void OnPropertyChanged(string name)
+        {
+            PropertyChangedEventHandler handler = PropertyChanged;
+            if (handler != null)
+            {
+                handler(this, new PropertyChangedEventArgs(name));
+            }
+        }
+    }
+
+
+
+
+	 public class SalesOrderLine : INotifyPropertyChanged
+    {
+        bool stationCompleted;
+        decimal warehouseIssuedQty;
+
+
+        public string DocNo { get; set; }
+        public string CustomerType { get; set; }
+        public string CustomerCode { get; set; }
+        public string CustomerName { get; set; }
+        public string BranchLocation { get; set; }
+        public string DeliveryAddress { get; set; }
+        public string DeliveryZone { get; set; } 
+        public string LineNo { get; set; }
+        public decimal Qty { get; set; }
+        public decimal ActualQty { get; set; }
+        public string ItemCode { get; set; }
+        public string BarCode { get; set; }
+        public string ItemDescription { get; set; }
+        public string Uom { get; set; }
+        public decimal StorageTemperature { get; set; }
+        public int TotalPack { get; set; }
+        public string ItemDescriptionQty
+        {
+            get { return string.Format("{0} / {1}{2}", ItemDescription, Qty, Uom); }
+        }
+         
+        public bool StationCompleted
+        {
+            get { return stationCompleted; }
+            set
+            {
+                if (stationCompleted == value) return;
+                stationCompleted = value;
+                RaisePropertyChanged("StationCompleted");
+            }
+        } 
+        public decimal WarehouseIssuedQty
+        {
+            get { return warehouseIssuedQty; }
+            set
+            {
+                if (warehouseIssuedQty == value) return;
+                warehouseIssuedQty = value;
+                RaisePropertyChanged("WarehouseIssuedQty");
+            }
+        }
+
+
+        public string WorkOrderNo {
+            get {
+                return string.Format("{0}/{1}", DocNo, LineNo);
+            }
+        }
+
+        public event PropertyChangedEventHandler PropertyChanged;
+        void RaisePropertyChanged(string fieldName)
+        {
+            if (PropertyChanged == null) return;
+            PropertyChanged(this, new PropertyChangedEventArgs(fieldName));
+        }
+
+    }

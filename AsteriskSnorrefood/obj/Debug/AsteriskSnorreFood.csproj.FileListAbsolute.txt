@@ -1,0 +1,1187 @@
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\AsteriskSnorreFood.exe.config
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\AsteriskSnorreFood.exe
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\AsteriskSnorreFood.pdb
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\AsteriskSnorrefood.Service.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Charts.v15.2.Core.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Data.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Mvvm.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Office.v15.2.Core.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.PivotGrid.v15.2.Core.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Printing.v15.2.Core.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.RichEdit.v15.2.Core.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Sparkline.v15.2.Core.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Utils.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Utils.v15.2.UI.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Controls.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Core.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Docking.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Grid.v15.2.Core.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Grid.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Layout.v15.2.Core.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.LayoutControl.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.NavBar.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Printing.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Themes.DXStyle.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Themes.SnorreFood.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraCharts.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraEditors.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraGauges.v15.2.Core.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraPrinting.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraReports.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraReports.v15.2.Extensions.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Extras.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Platform.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\Microsoft.Practices.ServiceLocation.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\netoaster.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\System.Web.Cors.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\System.Windows.Interactivity.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Pdf.v15.2.Core.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Pdf.v15.2.Drawing.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraBars.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraTreeList.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraRichEdit.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraVerticalGrid.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraLayout.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Ribbon.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.DocumentViewer.v15.2.Core.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.DataAccess.v15.2.UI.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.DataAccess.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraCharts.v15.2.Extensions.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraPivotGrid.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraNavBar.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.CodeParser.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraGrid.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraCharts.v15.2.Wizard.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpo.v15.2.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\AsteriskSnorrefood.Service.pdb
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Office.v15.2.Core.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.PivotGrid.v15.2.Core.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.RichEdit.v15.2.Core.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Sparkline.v15.2.Core.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Utils.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Utils.v15.2.UI.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Controls.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Core.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Data.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Printing.v15.2.Core.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Mvvm.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Docking.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Grid.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Grid.v15.2.Core.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Layout.v15.2.Core.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.LayoutControl.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.NavBar.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Printing.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraCharts.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraEditors.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraGauges.v15.2.Core.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraPrinting.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraReports.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraReports.v15.2.Extensions.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.pdb
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Extras.pdb
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Extras.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Platform.pdb
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Platform.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\Microsoft.Practices.ServiceLocation.pdb
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\Microsoft.Practices.ServiceLocation.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Pdf.v15.2.Core.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Pdf.v15.2.Drawing.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraBars.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraTreeList.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraRichEdit.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraVerticalGrid.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraLayout.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Ribbon.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.DocumentViewer.v15.2.Core.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.DataAccess.v15.2.UI.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.DataAccess.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraPivotGrid.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraNavBar.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraGrid.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraCharts.v15.2.Wizard.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpo.v15.2.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Office.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Office.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Office.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Office.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.PivotGrid.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.PivotGrid.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.PivotGrid.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.PivotGrid.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.RichEdit.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.RichEdit.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.RichEdit.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.RichEdit.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Sparkline.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Sparkline.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Sparkline.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Sparkline.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Utils.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Utils.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Utils.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Utils.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Utils.v15.2.UI.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Utils.v15.2.UI.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Utils.v15.2.UI.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Utils.v15.2.UI.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Controls.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Controls.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Controls.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Controls.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Core.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Core.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Core.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Core.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Data.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Data.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Data.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Data.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Printing.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Printing.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Printing.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Printing.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Docking.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Docking.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Docking.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Docking.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Grid.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Grid.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Grid.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Grid.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.LayoutControl.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.LayoutControl.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.LayoutControl.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.LayoutControl.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.NavBar.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.NavBar.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.NavBar.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.NavBar.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Printing.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Printing.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Printing.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Printing.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraCharts.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraCharts.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraCharts.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraCharts.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraEditors.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraEditors.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraEditors.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraEditors.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraGauges.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraGauges.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraGauges.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraGauges.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraPrinting.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraPrinting.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraPrinting.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraPrinting.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraReports.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraReports.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraReports.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraReports.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Pdf.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Pdf.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Pdf.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Pdf.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraBars.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraBars.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraBars.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraBars.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraTreeList.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraTreeList.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraTreeList.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraTreeList.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraRichEdit.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraRichEdit.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraRichEdit.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraRichEdit.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraLayout.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraLayout.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraLayout.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraLayout.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Ribbon.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Ribbon.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Ribbon.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Ribbon.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.DocumentViewer.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.DocumentViewer.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.DocumentViewer.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.DocumentViewer.v15.2.Core.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.DataAccess.v15.2.UI.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.DataAccess.v15.2.UI.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.DataAccess.v15.2.UI.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.DataAccess.v15.2.UI.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.DataAccess.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.DataAccess.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.DataAccess.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.DataAccess.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraPivotGrid.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraPivotGrid.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraPivotGrid.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraPivotGrid.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraNavBar.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraNavBar.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraNavBar.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraNavBar.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraGrid.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraGrid.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraGrid.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraGrid.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpo.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpo.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpo.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpo.v15.2.resources.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.csprojResolveAssemblyReference.cache
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\DXSplashScreen\SplashScreenView.baml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\LookupItemBalance.baml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\PickingNewLine.baml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Remarks.baml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\App.baml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\DXSplashScreen\SplashScreenView.g.cs
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\MainWindow.g.cs
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\LookupItemBalance.g.cs
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\PickingNewLine.g.cs
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\SalesOrder.g.cs
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Picking.g.cs
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\RawMaterial.g.cs
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Login.g.cs
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\FreshItem.g.cs
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Packing.g.cs
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Remarks.g.cs
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\ReprintPackedCarton.g.cs
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\UnPacking.g.cs
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\App.g.cs
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood_MarkupCompile.cache
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood_MarkupCompile.lref
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\MainWindow.baml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\SalesOrder.baml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Picking.baml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\RawMaterial.baml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Login.baml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\FreshItem.baml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Packing.baml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\ReprintPackedCarton.baml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\UnPacking.baml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.g.resources
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.Properties.Resources.resources
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrPickingCartonLabel_Format2.resources
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrPickingCartonLabel_Format1.resources
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrPickingTotal.resources
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrProductionLine_Format1.resources
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrRawMaterial.resources
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrCartonLabel_Format2.resources
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrCartonLabel_Format1.resources
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrCustomer.resources
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrProductionLine_Format2.resources
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.csproj.GenerateResource.Cache
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.exe.licenses
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.exe
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.pdb
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\AsteriskSnorreFood.exe.config
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.exe
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.pdb
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\AsteriskSnorreFood.exe
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\AsteriskSnorreFood.pdb
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\AsteriskSnorrefood.Service.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Charts.v15.2.Core.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Data.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Mvvm.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Office.v15.2.Core.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.PivotGrid.v15.2.Core.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Printing.v15.2.Core.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.RichEdit.v15.2.Core.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Sparkline.v15.2.Core.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Utils.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Utils.v15.2.UI.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Controls.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Core.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Docking.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Grid.v15.2.Core.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Grid.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Layout.v15.2.Core.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.LayoutControl.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.NavBar.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Printing.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Themes.DXStyle.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Themes.SnorreFood.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraCharts.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraEditors.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraGauges.v15.2.Core.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraPrinting.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraReports.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraReports.v15.2.Extensions.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Extras.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Platform.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\Microsoft.Practices.ServiceLocation.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\netoaster.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\System.Web.Cors.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\System.Windows.Interactivity.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Pdf.v15.2.Core.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Pdf.v15.2.Drawing.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraBars.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraTreeList.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraRichEdit.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraVerticalGrid.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraLayout.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Ribbon.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.DocumentViewer.v15.2.Core.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.DataAccess.v15.2.UI.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.DataAccess.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraCharts.v15.2.Extensions.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraPivotGrid.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraNavBar.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.CodeParser.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraGrid.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraCharts.v15.2.Wizard.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpo.v15.2.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\AsteriskSnorrefood.Service.pdb
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Office.v15.2.Core.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.PivotGrid.v15.2.Core.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.RichEdit.v15.2.Core.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Sparkline.v15.2.Core.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Utils.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Utils.v15.2.UI.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Controls.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Core.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Data.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Printing.v15.2.Core.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Mvvm.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Docking.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Grid.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Grid.v15.2.Core.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Layout.v15.2.Core.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.LayoutControl.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.NavBar.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Printing.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraCharts.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraEditors.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraGauges.v15.2.Core.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraPrinting.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraReports.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraReports.v15.2.Extensions.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.pdb
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Extras.pdb
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Extras.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Platform.pdb
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Platform.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\Microsoft.Practices.ServiceLocation.pdb
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\Microsoft.Practices.ServiceLocation.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Pdf.v15.2.Core.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Pdf.v15.2.Drawing.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraBars.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraTreeList.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraRichEdit.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraVerticalGrid.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraLayout.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Ribbon.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.DocumentViewer.v15.2.Core.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.DataAccess.v15.2.UI.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.DataAccess.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraPivotGrid.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraNavBar.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraGrid.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraCharts.v15.2.Wizard.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpo.v15.2.xml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Office.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Office.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Office.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Office.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.PivotGrid.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.PivotGrid.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.PivotGrid.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.PivotGrid.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.RichEdit.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.RichEdit.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.RichEdit.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.RichEdit.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Sparkline.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Sparkline.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Sparkline.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Sparkline.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Utils.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Utils.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Utils.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Utils.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Utils.v15.2.UI.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Utils.v15.2.UI.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Utils.v15.2.UI.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Utils.v15.2.UI.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Controls.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Controls.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Controls.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Controls.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Core.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Core.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Core.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Core.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Data.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Data.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Data.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Data.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Printing.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Printing.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Printing.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Printing.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Docking.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Docking.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Docking.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Docking.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Grid.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Grid.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Grid.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Grid.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.LayoutControl.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.LayoutControl.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.LayoutControl.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.LayoutControl.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.NavBar.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.NavBar.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.NavBar.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.NavBar.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Printing.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Printing.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Printing.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Printing.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraCharts.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraCharts.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraCharts.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraCharts.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraEditors.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraEditors.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraEditors.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraEditors.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraGauges.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraGauges.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraGauges.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraGauges.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraPrinting.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraPrinting.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraPrinting.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraPrinting.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraReports.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraReports.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraReports.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraReports.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Pdf.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Pdf.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Pdf.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Pdf.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraBars.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraBars.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraBars.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraBars.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraTreeList.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraTreeList.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraTreeList.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraTreeList.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraRichEdit.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraRichEdit.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraRichEdit.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraRichEdit.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraLayout.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraLayout.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraLayout.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraLayout.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Ribbon.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Ribbon.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Ribbon.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Ribbon.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.DocumentViewer.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.DocumentViewer.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.DocumentViewer.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.DocumentViewer.v15.2.Core.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.DataAccess.v15.2.UI.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.DataAccess.v15.2.UI.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.DataAccess.v15.2.UI.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.DataAccess.v15.2.UI.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.DataAccess.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.DataAccess.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.DataAccess.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.DataAccess.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraPivotGrid.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraPivotGrid.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraPivotGrid.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraPivotGrid.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraNavBar.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraNavBar.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraNavBar.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraNavBar.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraGrid.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraGrid.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraGrid.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraGrid.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpo.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpo.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpo.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpo.v15.2.resources.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.csprojResolveAssemblyReference.cache
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\DXSplashScreen\SplashScreenView.baml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\LookupItemBalance.baml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\PickingNewLine.baml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Remarks.baml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\App.baml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\DXSplashScreen\SplashScreenView.g.cs
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\MainWindow.g.cs
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\LookupItemBalance.g.cs
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\PickingNewLine.g.cs
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\SalesOrder.g.cs
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Picking.g.cs
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\RawMaterial.g.cs
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Login.g.cs
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\FreshItem.g.cs
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Packing.g.cs
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Remarks.g.cs
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\ReprintPackedCarton.g.cs
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\UnPacking.g.cs
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\App.g.cs
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood_MarkupCompile.cache
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood_MarkupCompile.lref
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\MainWindow.baml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\SalesOrder.baml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Picking.baml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\RawMaterial.baml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Login.baml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\FreshItem.baml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Packing.baml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\ReprintPackedCarton.baml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\UnPacking.baml
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.g.resources
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.Properties.Resources.resources
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrPickingCartonLabel_Format2.resources
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrPickingCartonLabel_Format1.resources
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrPickingTotal.resources
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrProductionLine_Format1.resources
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrRawMaterial.resources
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrCartonLabel_Format2.resources
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrCartonLabel_Format1.resources
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrCustomer.resources
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrProductionLine_Format2.resources
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.csproj.GenerateResource.Cache
+D:\SVN\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.exe.licenses
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\AsteriskSnorreFood.exe.config
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\AsteriskSnorreFood.exe
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\AsteriskSnorreFood.pdb
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\AsteriskSnorrefood.Service.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Charts.v15.2.Core.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Data.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Mvvm.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Office.v15.2.Core.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.PivotGrid.v15.2.Core.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Printing.v15.2.Core.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.RichEdit.v15.2.Core.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Sparkline.v15.2.Core.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Utils.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Utils.v15.2.UI.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Controls.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Core.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Docking.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Grid.v15.2.Core.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Grid.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Layout.v15.2.Core.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.LayoutControl.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.NavBar.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Printing.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Themes.DXStyle.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Themes.SnorreFood.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraCharts.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraEditors.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraGauges.v15.2.Core.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraPrinting.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraReports.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraReports.v15.2.Extensions.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Extras.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Platform.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\Microsoft.Practices.ServiceLocation.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\netoaster.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\System.Web.Cors.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\System.Windows.Interactivity.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Pdf.v15.2.Core.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Pdf.v15.2.Drawing.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraBars.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraTreeList.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraRichEdit.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraVerticalGrid.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraLayout.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Ribbon.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.DocumentViewer.v15.2.Core.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.DataAccess.v15.2.UI.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.DataAccess.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraCharts.v15.2.Extensions.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraPivotGrid.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraNavBar.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.CodeParser.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraGrid.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraCharts.v15.2.Wizard.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpo.v15.2.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\AsteriskSnorrefood.Service.pdb
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Office.v15.2.Core.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.PivotGrid.v15.2.Core.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.RichEdit.v15.2.Core.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Sparkline.v15.2.Core.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Utils.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Utils.v15.2.UI.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Controls.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Core.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Data.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Printing.v15.2.Core.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Mvvm.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Docking.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Grid.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Grid.v15.2.Core.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Layout.v15.2.Core.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.LayoutControl.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.NavBar.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Printing.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraCharts.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraEditors.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraGauges.v15.2.Core.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraPrinting.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraReports.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraReports.v15.2.Extensions.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.pdb
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Extras.pdb
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Extras.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Platform.pdb
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Platform.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\Microsoft.Practices.ServiceLocation.pdb
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\Microsoft.Practices.ServiceLocation.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Pdf.v15.2.Core.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Pdf.v15.2.Drawing.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraBars.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraTreeList.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraRichEdit.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraVerticalGrid.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraLayout.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Ribbon.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.DocumentViewer.v15.2.Core.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.DataAccess.v15.2.UI.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.DataAccess.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraPivotGrid.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraNavBar.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraGrid.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraCharts.v15.2.Wizard.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpo.v15.2.xml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Office.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Office.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Office.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Office.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.PivotGrid.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.PivotGrid.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.PivotGrid.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.PivotGrid.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.RichEdit.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.RichEdit.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.RichEdit.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.RichEdit.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Sparkline.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Sparkline.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Sparkline.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Sparkline.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Utils.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Utils.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Utils.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Utils.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Utils.v15.2.UI.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Utils.v15.2.UI.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Utils.v15.2.UI.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Utils.v15.2.UI.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Controls.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Controls.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Controls.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Controls.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Core.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Core.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Core.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Core.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Data.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Data.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Data.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Data.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Printing.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Printing.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Printing.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Printing.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Docking.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Docking.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Docking.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Docking.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Grid.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Grid.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Grid.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Grid.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.LayoutControl.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.LayoutControl.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.LayoutControl.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.LayoutControl.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.NavBar.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.NavBar.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.NavBar.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.NavBar.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Printing.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Printing.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Printing.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Printing.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraCharts.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraCharts.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraCharts.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraCharts.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraEditors.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraEditors.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraEditors.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraEditors.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraGauges.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraGauges.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraGauges.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraGauges.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraPrinting.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraPrinting.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraPrinting.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraPrinting.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraReports.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraReports.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraReports.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraReports.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Pdf.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Pdf.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Pdf.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Pdf.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraBars.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraBars.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraBars.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraBars.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraTreeList.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraTreeList.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraTreeList.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraTreeList.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraRichEdit.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraRichEdit.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraRichEdit.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraRichEdit.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraLayout.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraLayout.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraLayout.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraLayout.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Ribbon.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Ribbon.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Ribbon.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Ribbon.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.DocumentViewer.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.DocumentViewer.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.DocumentViewer.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.DocumentViewer.v15.2.Core.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.DataAccess.v15.2.UI.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.DataAccess.v15.2.UI.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.DataAccess.v15.2.UI.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.DataAccess.v15.2.UI.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.DataAccess.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.DataAccess.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.DataAccess.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.DataAccess.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraPivotGrid.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraPivotGrid.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraPivotGrid.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraPivotGrid.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraNavBar.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraNavBar.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraNavBar.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraNavBar.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraGrid.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraGrid.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraGrid.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraGrid.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpo.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpo.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpo.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpo.v15.2.resources.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.csprojResolveAssemblyReference.cache
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\DXSplashScreen\SplashScreenView.baml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\LookupItemBalance.baml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\PickingNewLine.baml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Remarks.baml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\App.baml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\DXSplashScreen\SplashScreenView.g.cs
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\MainWindow.g.cs
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\LookupItemBalance.g.cs
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\PickingNewLine.g.cs
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\SalesOrder.g.cs
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Picking.g.cs
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\RawMaterial.g.cs
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Login.g.cs
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\FreshItem.g.cs
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Packing.g.cs
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Remarks.g.cs
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\ReprintPackedCarton.g.cs
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\UnPacking.g.cs
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\App.g.cs
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood_MarkupCompile.cache
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood_MarkupCompile.lref
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\MainWindow.baml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\SalesOrder.baml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Picking.baml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\RawMaterial.baml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Login.baml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\FreshItem.baml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Packing.baml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\ReprintPackedCarton.baml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\UnPacking.baml
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.g.resources
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.Properties.Resources.resources
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrPickingCartonLabel_Format2.resources
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrPickingCartonLabel_Format1.resources
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrPickingTotal.resources
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrProductionLine_Format1.resources
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrRawMaterial.resources
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrCartonLabel_Format2.resources
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrCartonLabel_Format1.resources
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrCustomer.resources
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrProductionLine_Format2.resources
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.csproj.GenerateResource.Cache
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.exe.licenses
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.exe
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.pdb
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\AsteriskSnorreFood.exe.config
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\AsteriskSnorreFood.exe
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\AsteriskSnorreFood.pdb
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\AsteriskSnorrefood.Service.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Charts.v15.2.Core.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Data.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Mvvm.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Office.v15.2.Core.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.PivotGrid.v15.2.Core.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Printing.v15.2.Core.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.RichEdit.v15.2.Core.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Sparkline.v15.2.Core.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Utils.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Utils.v15.2.UI.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Controls.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Core.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Docking.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Grid.v15.2.Core.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Grid.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Layout.v15.2.Core.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.LayoutControl.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.NavBar.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Printing.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Themes.DXStyle.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Themes.SnorreFood.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraCharts.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraEditors.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraGauges.v15.2.Core.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraPrinting.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraReports.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraReports.v15.2.Extensions.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Extras.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Platform.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\Microsoft.Practices.ServiceLocation.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\netoaster.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\System.Web.Cors.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\System.Windows.Interactivity.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Pdf.v15.2.Core.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Pdf.v15.2.Drawing.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraBars.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraTreeList.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraRichEdit.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraVerticalGrid.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraLayout.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Ribbon.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.DocumentViewer.v15.2.Core.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.DataAccess.v15.2.UI.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.DataAccess.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraCharts.v15.2.Extensions.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraPivotGrid.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraNavBar.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.CodeParser.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraGrid.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraCharts.v15.2.Wizard.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpo.v15.2.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\AsteriskSnorrefood.Service.pdb
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\AsteriskSnorrefood.Service.dll.config
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Office.v15.2.Core.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.PivotGrid.v15.2.Core.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.RichEdit.v15.2.Core.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Sparkline.v15.2.Core.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Utils.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Utils.v15.2.UI.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Controls.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Core.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Data.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Printing.v15.2.Core.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Mvvm.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Docking.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Grid.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Grid.v15.2.Core.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Layout.v15.2.Core.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.LayoutControl.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.NavBar.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Printing.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraCharts.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraEditors.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraGauges.v15.2.Core.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraPrinting.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraReports.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraReports.v15.2.Extensions.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.pdb
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Extras.pdb
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Extras.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Platform.pdb
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\GalaSoft.MvvmLight.Platform.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\Microsoft.Practices.ServiceLocation.pdb
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\Microsoft.Practices.ServiceLocation.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Pdf.v15.2.Core.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Pdf.v15.2.Drawing.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraBars.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraTreeList.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraRichEdit.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraVerticalGrid.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraLayout.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.Ribbon.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpf.DocumentViewer.v15.2.Core.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.DataAccess.v15.2.UI.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.DataAccess.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraPivotGrid.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraNavBar.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraGrid.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.XtraCharts.v15.2.Wizard.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\DevExpress.Xpo.v15.2.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Office.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Office.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Office.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Office.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.PivotGrid.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.PivotGrid.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.PivotGrid.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.PivotGrid.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.RichEdit.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.RichEdit.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.RichEdit.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.RichEdit.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Sparkline.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Sparkline.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Sparkline.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Sparkline.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Utils.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Utils.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Utils.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Utils.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Utils.v15.2.UI.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Utils.v15.2.UI.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Utils.v15.2.UI.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Utils.v15.2.UI.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Controls.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Controls.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Controls.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Controls.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Core.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Core.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Core.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Core.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Data.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Data.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Data.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Data.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Printing.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Printing.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Printing.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Printing.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Docking.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Docking.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Docking.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Docking.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Grid.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Grid.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Grid.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Grid.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.LayoutControl.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.LayoutControl.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.LayoutControl.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.LayoutControl.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.NavBar.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.NavBar.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.NavBar.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.NavBar.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Printing.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Printing.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Printing.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Printing.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraCharts.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraCharts.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraCharts.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraCharts.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraEditors.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraEditors.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraEditors.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraEditors.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraGauges.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraGauges.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraGauges.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraGauges.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraPrinting.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraPrinting.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraPrinting.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraPrinting.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraReports.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraReports.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraReports.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraReports.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Pdf.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Pdf.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Pdf.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Pdf.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraBars.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraBars.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraBars.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraBars.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraTreeList.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraTreeList.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraTreeList.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraTreeList.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraRichEdit.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraRichEdit.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraRichEdit.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraRichEdit.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraLayout.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraLayout.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraLayout.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraLayout.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.Ribbon.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.Ribbon.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.Ribbon.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.Ribbon.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpf.DocumentViewer.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpf.DocumentViewer.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpf.DocumentViewer.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpf.DocumentViewer.v15.2.Core.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.DataAccess.v15.2.UI.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.DataAccess.v15.2.UI.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.DataAccess.v15.2.UI.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.DataAccess.v15.2.UI.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.DataAccess.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.DataAccess.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.DataAccess.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.DataAccess.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraPivotGrid.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraPivotGrid.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraPivotGrid.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraPivotGrid.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraNavBar.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraNavBar.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraNavBar.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraNavBar.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraGrid.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraGrid.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraGrid.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraGrid.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\de\DevExpress.Xpo.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\es\DevExpress.Xpo.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ja\DevExpress.Xpo.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\bin\Debug\ru\DevExpress.Xpo.v15.2.resources.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.csprojAssemblyReference.cache
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\DXSplashScreen\SplashScreenView.baml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\LookupItemBalance.baml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\PickingNewLine.baml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Remarks.baml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\App.baml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\DXSplashScreen\SplashScreenView.g.cs
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\MainWindow.g.cs
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\LookupItemBalance.g.cs
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\PickingNewLine.g.cs
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\SalesOrder.g.cs
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Picking.g.cs
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\RawMaterial.g.cs
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Login.g.cs
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\FreshItem.g.cs
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Packing.g.cs
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Remarks.g.cs
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\ReprintPackedCarton.g.cs
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\UnPacking.g.cs
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\App.g.cs
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood_MarkupCompile.cache
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood_MarkupCompile.lref
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\MainWindow.baml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\SalesOrder.baml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Picking.baml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\RawMaterial.baml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Login.baml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\FreshItem.baml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\Packing.baml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\ReprintPackedCarton.baml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\Views\UnPacking.baml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.g.resources
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.Properties.Resources.resources
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrPickingCartonLabel_Format2.resources
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrPickingCartonLabel_Format1.resources
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrPickingTotal.resources
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrProductionLine_Format1.resources
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrRawMaterial.resources
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrCartonLabel_Format2.resources
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrCartonLabel_Format1.resources
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrCustomer.resources
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.xrProductionLine_Format2.resources
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.csproj.GenerateResource.cache
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.exe.licenses
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.csproj.CoreCompileInputs.cache
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.csproj.CopyComplete
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.exe
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood\obj\Debug\AsteriskSnorreFood.pdb

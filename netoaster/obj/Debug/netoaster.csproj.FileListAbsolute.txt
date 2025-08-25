@@ -1,0 +1,75 @@
+C:\Users\asterisk\Downloads\netoaster-master\netoaster\bin\Debug\netoaster.dll
+C:\Users\asterisk\Downloads\netoaster-master\netoaster\bin\Debug\netoaster.pdb
+C:\Users\asterisk\Downloads\netoaster-master\netoaster\obj\Debug\netoaster.csprojResolveAssemblyReference.cache
+C:\Users\asterisk\Downloads\netoaster-master\netoaster\obj\Debug\infotoast.g.cs
+C:\Users\asterisk\Downloads\netoaster-master\netoaster\obj\Debug\warningtoast.g.cs
+C:\Users\asterisk\Downloads\netoaster-master\netoaster\obj\Debug\successtoast.g.cs
+C:\Users\asterisk\Downloads\netoaster-master\netoaster\obj\Debug\errortoast.g.cs
+C:\Users\asterisk\Downloads\netoaster-master\netoaster\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\asterisk\Downloads\netoaster-master\netoaster\obj\Debug\netoaster_MarkupCompile.cache
+C:\Users\asterisk\Downloads\netoaster-master\netoaster\obj\Debug\netoaster_MarkupCompile.lref
+C:\Users\asterisk\Downloads\netoaster-master\netoaster\obj\Debug\infotoast.baml
+C:\Users\asterisk\Downloads\netoaster-master\netoaster\obj\Debug\warningtoast.baml
+C:\Users\asterisk\Downloads\netoaster-master\netoaster\obj\Debug\successtoast.baml
+C:\Users\asterisk\Downloads\netoaster-master\netoaster\obj\Debug\errortoast.baml
+C:\Users\asterisk\Downloads\netoaster-master\netoaster\obj\Debug\netoaster.g.resources
+C:\Users\asterisk\Downloads\netoaster-master\netoaster\obj\Debug\netoaster.Properties.Resources.resources
+C:\Users\asterisk\Downloads\netoaster-master\netoaster\obj\Debug\netoaster.csproj.GenerateResource.Cache
+C:\Users\asterisk\Downloads\netoaster-master\netoaster\obj\Debug\netoaster.dll
+C:\Users\asterisk\Downloads\netoaster-master\netoaster\obj\Debug\netoaster.pdb
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\netoaster\bin\Debug\netoaster.dll
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\netoaster\bin\Debug\netoaster.pdb
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\netoaster\obj\Debug\infotoast.g.cs
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\netoaster\obj\Debug\warningtoast.g.cs
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\netoaster\obj\Debug\successtoast.g.cs
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\netoaster\obj\Debug\errortoast.g.cs
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\netoaster\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\netoaster\obj\Debug\netoaster_MarkupCompile.cache
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\netoaster\obj\Debug\netoaster_MarkupCompile.lref
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\netoaster\obj\Debug\infotoast.baml
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\netoaster\obj\Debug\warningtoast.baml
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\netoaster\obj\Debug\successtoast.baml
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\netoaster\obj\Debug\errortoast.baml
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\netoaster\obj\Debug\netoaster.g.resources
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\netoaster\obj\Debug\netoaster.Properties.Resources.resources
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\netoaster\obj\Debug\netoaster.csproj.GenerateResource.Cache
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\netoaster\obj\Debug\netoaster.dll
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\netoaster\obj\Debug\netoaster.pdb
+D:\TFS\AsteriskSnorreFood\netoaster\bin\Debug\netoaster.dll
+D:\TFS\AsteriskSnorreFood\netoaster\bin\Debug\netoaster.pdb
+D:\TFS\AsteriskSnorreFood\netoaster\obj\Debug\infotoast.g.cs
+D:\TFS\AsteriskSnorreFood\netoaster\obj\Debug\warningtoast.g.cs
+D:\TFS\AsteriskSnorreFood\netoaster\obj\Debug\successtoast.g.cs
+D:\TFS\AsteriskSnorreFood\netoaster\obj\Debug\errortoast.g.cs
+D:\TFS\AsteriskSnorreFood\netoaster\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\TFS\AsteriskSnorreFood\netoaster\obj\Debug\netoaster_MarkupCompile.cache
+D:\TFS\AsteriskSnorreFood\netoaster\obj\Debug\netoaster_MarkupCompile.lref
+D:\TFS\AsteriskSnorreFood\netoaster\obj\Debug\infotoast.baml
+D:\TFS\AsteriskSnorreFood\netoaster\obj\Debug\warningtoast.baml
+D:\TFS\AsteriskSnorreFood\netoaster\obj\Debug\successtoast.baml
+D:\TFS\AsteriskSnorreFood\netoaster\obj\Debug\errortoast.baml
+D:\TFS\AsteriskSnorreFood\netoaster\obj\Debug\netoaster.g.resources
+D:\TFS\AsteriskSnorreFood\netoaster\obj\Debug\netoaster.Properties.Resources.resources
+D:\TFS\AsteriskSnorreFood\netoaster\obj\Debug\netoaster.csproj.GenerateResource.Cache
+D:\TFS\AsteriskSnorreFood\netoaster\obj\Debug\netoaster.dll
+D:\TFS\AsteriskSnorreFood\netoaster\obj\Debug\netoaster.pdb
+D:\TFS\AsteriskSnorreFood\netoaster\obj\Debug\netoaster.csprojResolveAssemblyReference.cache
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\netoaster\bin\Debug\netoaster.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\netoaster\bin\Debug\netoaster.pdb
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\netoaster\obj\Debug\infotoast.g.cs
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\netoaster\obj\Debug\warningtoast.g.cs
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\netoaster\obj\Debug\successtoast.g.cs
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\netoaster\obj\Debug\errortoast.g.cs
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\netoaster\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\netoaster\obj\Debug\netoaster_MarkupCompile.cache
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\netoaster\obj\Debug\netoaster_MarkupCompile.lref
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\netoaster\obj\Debug\infotoast.baml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\netoaster\obj\Debug\warningtoast.baml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\netoaster\obj\Debug\successtoast.baml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\netoaster\obj\Debug\errortoast.baml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\netoaster\obj\Debug\netoaster.g.resources
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\netoaster\obj\Debug\netoaster.Properties.Resources.resources
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\netoaster\obj\Debug\netoaster.csproj.GenerateResource.Cache
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\netoaster\obj\Debug\netoaster.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\netoaster\obj\Debug\netoaster.pdb
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\netoaster\obj\Debug\netoaster.csprojResolveAssemblyReference.cache

@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="utf-8"?>
+<definitions xmlns:tns="urn:microsoft-dynamics-schemas/codeunit/WS_SF_CU_Functions" targetNamespace="urn:microsoft-dynamics-schemas/codeunit/WS_SF_CU_Functions" xmlns="http://schemas.xmlsoap.org/wsdl/">
+  <types>
+    <schema elementFormDefault="qualified" targetNamespace="urn:microsoft-dynamics-schemas/codeunit/WS_SF_CU_Functions" xmlns="http://www.w3.org/2001/XMLSchema">
+      <element name="CreatePackingRec">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="wOnO" type="string" />
+            <element minOccurs="1" maxOccurs="1" name="wOLINE" type="int" />
+            <element minOccurs="1" maxOccurs="1" name="prodLotNoa46" type="string" />
+            <element minOccurs="1" maxOccurs="1" name="newRequest" type="boolean" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="CreatePackingRec_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="CompletedPacking">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="navCtn" type="string" />
+            <element minOccurs="1" maxOccurs="1" name="totWt" type="decimal" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="CompletedPacking_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="ProdHandover">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="ProdHandover_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="CreateProductPallet">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="productionLotNo" type="string" />
+            <element minOccurs="1" maxOccurs="1" name="itemNo" type="string" />
+            <element minOccurs="1" maxOccurs="1" name="itemVariantNo" type="string" />
+            <element minOccurs="1" maxOccurs="1" name="handOverDoc" type="string" />
+            <element minOccurs="1" maxOccurs="1" name="wONo" type="string" />
+            <element minOccurs="1" maxOccurs="1" name="splitPallet" type="boolean" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="CreateProductPallet_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="PostRMReturnBatch">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="PostRMReturnBatch_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="ProdTakeOver">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="hdOverNo" type="string" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="ProdTakeOver_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="UpdateSOWeight">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="docType" type="string" />
+            <element minOccurs="1" maxOccurs="1" name="docNo" type="string" />
+            <element minOccurs="1" maxOccurs="1" name="docLineNo" type="int" />
+            <element minOccurs="1" maxOccurs="1" name="totalWt" type="decimal" />
+            <element minOccurs="1" maxOccurs="1" name="noOfFish" type="decimal" />
+            <element minOccurs="1" maxOccurs="1" name="bestBeforeDate" type="date" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="UpdateSOWeight_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="ProdTakeOVerRM">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="wONo" type="string" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="ProdTakeOVerRM_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="AssignPalletNo">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="assignDate" type="date" />
+            <element minOccurs="1" maxOccurs="1" name="productType" type="int" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="AssignPalletNo_Result">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="return_value" type="string" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="DeleteWeightDetailCarton">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="docType" type="string" />
+            <element minOccurs="1" maxOccurs="1" name="docNo" type="string" />
+            <element minOccurs="1" maxOccurs="1" name="docLineNo" type="int" />
+            <element minOccurs="1" maxOccurs="1" name="detailLineNo" type="int" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="DeleteWeightDetailCarton_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="UpdateAcceptedQtyByLine">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="wONo" type="string" />
+            <element minOccurs="1" maxOccurs="1" name="wOLineNo" type="int" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="UpdateAcceptedQtyByLine_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="GetCartonNo">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="navCartonNo" type="string" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="GetCartonNo_Result">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="return_value" type="string" />
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+  </types>
+  <message name="CreatePackingRec">
+    <part name="parameters" element="tns:CreatePackingRec" />
+  </message>
+  <message name="CreatePackingRec_Result">
+    <part name="parameters" element="tns:CreatePackingRec_Result" />
+  </message>
+  <message name="CompletedPacking">
+    <part name="parameters" element="tns:CompletedPacking" />
+  </message>
+  <message name="CompletedPacking_Result">
+    <part name="parameters" element="tns:CompletedPacking_Result" />
+  </message>
+  <message name="ProdHandover">
+    <part name="parameters" element="tns:ProdHandover" />
+  </message>
+  <message name="ProdHandover_Result">
+    <part name="parameters" element="tns:ProdHandover_Result" />
+  </message>
+  <message name="CreateProductPallet">
+    <part name="parameters" element="tns:CreateProductPallet" />
+  </message>
+  <message name="CreateProductPallet_Result">
+    <part name="parameters" element="tns:CreateProductPallet_Result" />
+  </message>
+  <message name="PostRMReturnBatch">
+    <part name="parameters" element="tns:PostRMReturnBatch" />
+  </message>
+  <message name="PostRMReturnBatch_Result">
+    <part name="parameters" element="tns:PostRMReturnBatch_Result" />
+  </message>
+  <message name="ProdTakeOver">
+    <part name="parameters" element="tns:ProdTakeOver" />
+  </message>
+  <message name="ProdTakeOver_Result">
+    <part name="parameters" element="tns:ProdTakeOver_Result" />
+  </message>
+  <message name="UpdateSOWeight">
+    <part name="parameters" element="tns:UpdateSOWeight" />
+  </message>
+  <message name="UpdateSOWeight_Result">
+    <part name="parameters" element="tns:UpdateSOWeight_Result" />
+  </message>
+  <message name="ProdTakeOVerRM">
+    <part name="parameters" element="tns:ProdTakeOVerRM" />
+  </message>
+  <message name="ProdTakeOVerRM_Result">
+    <part name="parameters" element="tns:ProdTakeOVerRM_Result" />
+  </message>
+  <message name="AssignPalletNo">
+    <part name="parameters" element="tns:AssignPalletNo" />
+  </message>
+  <message name="AssignPalletNo_Result">
+    <part name="parameters" element="tns:AssignPalletNo_Result" />
+  </message>
+  <message name="DeleteWeightDetailCarton">
+    <part name="parameters" element="tns:DeleteWeightDetailCarton" />
+  </message>
+  <message name="DeleteWeightDetailCarton_Result">
+    <part name="parameters" element="tns:DeleteWeightDetailCarton_Result" />
+  </message>
+  <message name="UpdateAcceptedQtyByLine">
+    <part name="parameters" element="tns:UpdateAcceptedQtyByLine" />
+  </message>
+  <message name="UpdateAcceptedQtyByLine_Result">
+    <part name="parameters" element="tns:UpdateAcceptedQtyByLine_Result" />
+  </message>
+  <message name="GetCartonNo">
+    <part name="parameters" element="tns:GetCartonNo" />
+  </message>
+  <message name="GetCartonNo_Result">
+    <part name="parameters" element="tns:GetCartonNo_Result" />
+  </message>
+  <portType name="WS_SF_CU_Functions_Port">
+    <operation name="CreatePackingRec">
+      <input name="CreatePackingRec" message="tns:CreatePackingRec" />
+      <output name="CreatePackingRec_Result" message="tns:CreatePackingRec_Result" />
+    </operation>
+    <operation name="CompletedPacking">
+      <input name="CompletedPacking" message="tns:CompletedPacking" />
+      <output name="CompletedPacking_Result" message="tns:CompletedPacking_Result" />
+    </operation>
+    <operation name="ProdHandover">
+      <input name="ProdHandover" message="tns:ProdHandover" />
+      <output name="ProdHandover_Result" message="tns:ProdHandover_Result" />
+    </operation>
+    <operation name="CreateProductPallet">
+      <input name="CreateProductPallet" message="tns:CreateProductPallet" />
+      <output name="CreateProductPallet_Result" message="tns:CreateProductPallet_Result" />
+    </operation>
+    <operation name="PostRMReturnBatch">
+      <input name="PostRMReturnBatch" message="tns:PostRMReturnBatch" />
+      <output name="PostRMReturnBatch_Result" message="tns:PostRMReturnBatch_Result" />
+    </operation>
+    <operation name="ProdTakeOver">
+      <input name="ProdTakeOver" message="tns:ProdTakeOver" />
+      <output name="ProdTakeOver_Result" message="tns:ProdTakeOver_Result" />
+    </operation>
+    <operation name="UpdateSOWeight">
+      <input name="UpdateSOWeight" message="tns:UpdateSOWeight" />
+      <output name="UpdateSOWeight_Result" message="tns:UpdateSOWeight_Result" />
+    </operation>
+    <operation name="ProdTakeOVerRM">
+      <input name="ProdTakeOVerRM" message="tns:ProdTakeOVerRM" />
+      <output name="ProdTakeOVerRM_Result" message="tns:ProdTakeOVerRM_Result" />
+    </operation>
+    <operation name="AssignPalletNo">
+      <input name="AssignPalletNo" message="tns:AssignPalletNo" />
+      <output name="AssignPalletNo_Result" message="tns:AssignPalletNo_Result" />
+    </operation>
+    <operation name="DeleteWeightDetailCarton">
+      <input name="DeleteWeightDetailCarton" message="tns:DeleteWeightDetailCarton" />
+      <output name="DeleteWeightDetailCarton_Result" message="tns:DeleteWeightDetailCarton_Result" />
+    </operation>
+    <operation name="UpdateAcceptedQtyByLine">
+      <input name="UpdateAcceptedQtyByLine" message="tns:UpdateAcceptedQtyByLine" />
+      <output name="UpdateAcceptedQtyByLine_Result" message="tns:UpdateAcceptedQtyByLine_Result" />
+    </operation>
+    <operation name="GetCartonNo">
+      <input name="GetCartonNo" message="tns:GetCartonNo" />
+      <output name="GetCartonNo_Result" message="tns:GetCartonNo_Result" />
+    </operation>
+  </portType>
+  <binding name="WS_SF_CU_Functions_Binding" type="tns:WS_SF_CU_Functions_Port">
+    <binding transport="http://schemas.xmlsoap.org/soap/http" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+    <operation name="CreatePackingRec">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_SF_CU_Functions:CreatePackingRec" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="CreatePackingRec">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="CreatePackingRec_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="CompletedPacking">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_SF_CU_Functions:CompletedPacking" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="CompletedPacking">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="CompletedPacking_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="ProdHandover">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_SF_CU_Functions:ProdHandover" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="ProdHandover">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="ProdHandover_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="CreateProductPallet">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_SF_CU_Functions:CreateProductPallet" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="CreateProductPallet">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="CreateProductPallet_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="PostRMReturnBatch">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_SF_CU_Functions:PostRMReturnBatch" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="PostRMReturnBatch">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="PostRMReturnBatch_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="ProdTakeOver">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_SF_CU_Functions:ProdTakeOver" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="ProdTakeOver">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="ProdTakeOver_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="UpdateSOWeight">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_SF_CU_Functions:UpdateSOWeight" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="UpdateSOWeight">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="UpdateSOWeight_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="ProdTakeOVerRM">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_SF_CU_Functions:ProdTakeOVerRM" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="ProdTakeOVerRM">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="ProdTakeOVerRM_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="AssignPalletNo">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_SF_CU_Functions:AssignPalletNo" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="AssignPalletNo">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="AssignPalletNo_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="DeleteWeightDetailCarton">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_SF_CU_Functions:DeleteWeightDetailCarton" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="DeleteWeightDetailCarton">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="DeleteWeightDetailCarton_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="UpdateAcceptedQtyByLine">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_SF_CU_Functions:UpdateAcceptedQtyByLine" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="UpdateAcceptedQtyByLine">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="UpdateAcceptedQtyByLine_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="GetCartonNo">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_SF_CU_Functions:GetCartonNo" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="GetCartonNo">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="GetCartonNo_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+  </binding>
+  <service name="WS_SF_CU_Functions">
+    <port name="WS_SF_CU_Functions_Port" binding="tns:WS_SF_CU_Functions_Binding">
+      <address location="http://nav-2016:9087/Nav9086/Ws/ReplaceWithAPercentEncodedCompanyName/Codeunit/WS_SF_CU_Functions" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+    </port>
+  </service>
+</definitions>

@@ -1,0 +1,895 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{96CCDE05-0A99-4144-A12F-25FE8B68C506}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>AsteriskSnorrefood.Service</RootNamespace>
+    <AssemblyName>AsteriskSnorrefood.Service</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="PresentationCore" />
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BaseService.cs" />
+    <Compile Include="Common.cs" />
+    <Compile Include="ProductionPackingDetailBiz.cs" />
+    <Compile Include="PrintPickedCartonBiz.cs" />
+    <Compile Include="PackingListDetailBiz.cs" />
+    <Compile Include="PurchaseLineBiz.cs" />
+    <Compile Include="ItemLedgerEntryBiz.cs" />
+    <Compile Include="PalletMasterBiz.cs" />
+    <Compile Include="HandOverControlBiz.cs" />
+    <Compile Include="LocationBiz.cs" />
+    <Compile Include="TransferLineBiz.cs" />
+    <Compile Include="TransferHeaderBiz.cs" />
+    <Compile Include="SalesLineBiz.cs" />
+    <Compile Include="SalesHeaderBiz.cs" />
+    <Compile Include="ProductWeightRequestSearchBiz.cs" />
+    <Compile Include="ReceiveCartonDetailBiz.cs" />
+    <Compile Include="PalletDetailBiz.cs" />
+    <Compile Include="ItemReceiveBiz.cs" />
+    <Compile Include="Partial.cs" />
+    <Compile Include="AuthenticationBiz.cs" />
+    <Compile Include="FreshItemBiz.cs" />
+    <Compile Include="PalletStatusBiz.cs" />
+    <Compile Include="StockCountSubmitBiz.cs" />
+    <Compile Include="WareHouseItemPickBiz.cs" />
+    <Compile Include="StockCountEntryBiz.cs" />
+    <Compile Include="WareHousePickListBiz.cs" />
+    <Compile Include="SystemCompanyBiz.cs" />
+    <Compile Include="ProductTrayWeightBiz.cs" />
+    <Compile Include="ProductWeightRequestBiz.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="CodeUnitBiz.cs" />
+    <Compile Include="ProductWeightDetailBiz.cs" />
+    <Compile Include="Web References\SystemService\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WSProductTrayWeightService\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_Codeunit_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\ProductWeightDetailService\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\ProducWeightRequestService\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_CU_AIO_Mgt_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_CU_PO_Integration_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_Fresh_Item_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_Hand_Over_Control_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_ItemPickInsert_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_Item_Ledger_Entry_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_Location_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_Packing_List_Detail_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_Packing_Search_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_Pallet_Detail_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_Pallet_Status_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_PO_Carton_Detail_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_PO_Item_To_Receive_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_PO_Pallet_Master_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_Print_Picked_Carton_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_Production_Packing_Detail_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_Purchase_Line_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_Sales_Header_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_Sales_Line_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_SF_CU_Functions_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_StockCount_Entry_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_StockCount_Functions_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_StockCount_Submit_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_StockTake_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_Transfer_Line_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_Transfer_Order_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_WH_ItemPick_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WS_WH_PickList_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferences Include="Web References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\ProductWeightDetailService\WS_Product_Weight_Detail1.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\ProducWeightRequestService\WS_Product_Wt_Request1.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\SystemService\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\SystemService\SystemService.wsdl" />
+    <None Include="Web References\WSProductTrayWeightService\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WSProductTrayWeightService\WS_Product_Tray_Weight.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSProductTrayWeightService\WS_Product_Tray_Weight.wsdl" />
+    <None Include="Web References\WS_Codeunit_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_Codeunit_Service\WS_Codeunit.wsdl" />
+    <None Include="Web References\ProductWeightDetailService\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\ProductWeightDetailService\WS_Product_Weight_Detail.wsdl" />
+    <None Include="Web References\ProducWeightRequestService\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\ProducWeightRequestService\WS_Product_Wt_Request.wsdl" />
+    <None Include="Web References\WS_CU_AIO_Mgt_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_CU_AIO_Mgt_Service\WS_CU_AIO_Mgt.wsdl" />
+    <None Include="Web References\WS_CU_PO_Integration_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_CU_PO_Integration_Service\WS_CU_PO_Integration.wsdl" />
+    <None Include="Web References\WS_Fresh_Item_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_Fresh_Item_Service\WS_Fresh_Item.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_Fresh_Item_Service\WS_Fresh_Item.wsdl" />
+    <None Include="Web References\WS_Hand_Over_Control_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_Hand_Over_Control_Service\WS_Hand_Over_Control.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_Hand_Over_Control_Service\WS_Hand_Over_Control.wsdl" />
+    <None Include="Web References\WS_ItemPickInsert_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_ItemPickInsert_Service\WS_ItemPickInsert.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_ItemPickInsert_Service\WS_ItemPickInsert.wsdl" />
+    <None Include="Web References\WS_Item_Ledger_Entry_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_Item_Ledger_Entry_Service\WS_Item_Ledger_Entry.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_Item_Ledger_Entry_Service\WS_Item_Ledger_Entry.wsdl" />
+    <None Include="Web References\WS_Location_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_Location_Service\WS_Location.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_Location_Service\WS_Location.wsdl" />
+    <None Include="Web References\WS_Packing_List_Detail_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_Packing_List_Detail_Service\WS_Packing_List_Detail.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_Packing_List_Detail_Service\WS_Packing_List_Detail.wsdl" />
+    <None Include="Web References\WS_Packing_Search_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_Packing_Search_Service\WS_Packing_Search.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_Packing_Search_Service\WS_Packing_Search.wsdl" />
+    <None Include="Web References\WS_Pallet_Detail_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_Pallet_Detail_Service\WS_Pallet_Detail.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_Pallet_Detail_Service\WS_Pallet_Detail.wsdl" />
+    <None Include="Web References\WS_Pallet_Status_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_Pallet_Status_Service\WS_Pallet_Status.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_Pallet_Status_Service\WS_Pallet_Status.wsdl" />
+    <None Include="Web References\WS_PO_Carton_Detail_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_PO_Carton_Detail_Service\WS_PO_Carton_Detail.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_PO_Carton_Detail_Service\WS_PO_Carton_Detail.wsdl" />
+    <None Include="Web References\WS_PO_Item_To_Receive_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_PO_Item_To_Receive_Service\WS_PO_Item_To_Receive.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_PO_Item_To_Receive_Service\WS_PO_Item_To_Receive.wsdl" />
+    <None Include="Web References\WS_PO_Pallet_Master_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_PO_Pallet_Master_Service\WS_PO_Pallet_Master.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_PO_Pallet_Master_Service\WS_PO_Pallet_Master.wsdl" />
+    <None Include="Web References\WS_Print_Picked_Carton_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_Print_Picked_Carton_Service\WS_Print_Picked_Carton.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_Print_Picked_Carton_Service\WS_Print_Picked_Carton.wsdl" />
+    <None Include="Web References\WS_Production_Packing_Detail_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_Production_Packing_Detail_Service\WS_Production_Packing_Detail.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_Production_Packing_Detail_Service\WS_Production_Packing_Detail.wsdl" />
+    <None Include="Web References\WS_Purchase_Line_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_Purchase_Line_Service\WS_Purchase_Line.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_Purchase_Line_Service\WS_Purchase_Line.wsdl" />
+    <None Include="Web References\WS_Sales_Header_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_Sales_Header_Service\WS_Sales_Header.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_Sales_Header_Service\WS_Sales_Header.wsdl" />
+    <None Include="Web References\WS_Sales_Line_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_Sales_Line_Service\WS_Sales_Line.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_Sales_Line_Service\WS_Sales_Line.wsdl" />
+    <None Include="Web References\WS_SF_CU_Functions_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_SF_CU_Functions_Service\WS_SF_CU_Functions.wsdl" />
+    <None Include="Web References\WS_StockCount_Entry_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_StockCount_Entry_Service\WS_StockCount_Entry.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_StockCount_Entry_Service\WS_StockCount_Entry.wsdl" />
+    <None Include="Web References\WS_StockCount_Functions_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_StockCount_Functions_Service\WS_StockCount_Functions.wsdl" />
+    <None Include="Web References\WS_StockCount_Submit_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_StockCount_Submit_Service\WS_StockCount_Submit.wsdl" />
+    <None Include="Web References\WS_StockCount_Submit_Service\WS_StockCount_Submit1.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_StockTake_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_StockTake_Service\WS_StockTake.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_StockTake_Service\WS_StockTake.wsdl" />
+    <None Include="Web References\WS_Transfer_Line_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_Transfer_Line_Service\WS_Transfer_Line.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_Transfer_Line_Service\WS_Transfer_Line.wsdl" />
+    <None Include="Web References\WS_Transfer_Order_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_Transfer_Order_Service\WS_Transfer_Order.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_Transfer_Order_Service\WS_Transfer_Order.wsdl" />
+    <None Include="Web References\WS_WH_ItemPick_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_WH_ItemPick_Service\WS_WH_ItemPick.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_WH_ItemPick_Service\WS_WH_ItemPick.wsdl" />
+    <None Include="Web References\WS_WH_PickList_Service\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WS_WH_PickList_Service\WS_WH_Pick_List.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WS_WH_PickList_Service\WS_WH_Pick_List.wsdl" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Codeunit/WS_CU_AIO_Mgt">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_CU_AIO_Mgt_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Codeunit/WS_CU_AIO_Mgt</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_CU_AIO_Mgt_Service_WS_CU_AIO_Mgt</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Codeunit/WS_CU_PO_Integration">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_CU_PO_Integration_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Codeunit/WS_CU_PO_Integration</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_CU_PO_Integration_Service_WS_CU_PO_Integration</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/Ws/Codeunit/WS_SF_CU_Functions">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_SF_CU_Functions_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/Ws/Codeunit/WS_SF_CU_Functions</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_SF_CU_Functions_Service_WS_SF_CU_Functions</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Codeunit/WS_StockCount_Functions">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_StockCount_Functions_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Codeunit/WS_StockCount_Functions</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_StockCount_Functions_Service_WS_StockCount_Functions</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Page/WS_Fresh_Item">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_Fresh_Item_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Page/WS_Fresh_Item</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_Fresh_Item_Service_WS_Fresh_Item_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Page/WS_Hand_Over_Control">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_Hand_Over_Control_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Page/WS_Hand_Over_Control</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_Hand_Over_Control_Service_WS_Hand_Over_Control_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Page/WS_ItemPickInsert">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_ItemPickInsert_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Page/WS_ItemPickInsert</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_ItemPickInsert_Service_WS_ItemPickInsert_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/Ws/Page/WS_Item_Ledger_Entry">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_Item_Ledger_Entry_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/Ws/Page/WS_Item_Ledger_Entry</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_Item_Ledger_Entry_Service_WS_Item_Ledger_Entry_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/Ws/Page/WS_Location">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_Location_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/Ws/Page/WS_Location</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_Location_Service_WS_Location_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/Ws/Page/WS_Packing_List_Detail">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_Packing_List_Detail_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/Ws/Page/WS_Packing_List_Detail</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_Packing_List_Detail_Service_WS_Packing_List_Detail_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/Ws/Page/WS_Packing_Search">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_Packing_Search_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/Ws/Page/WS_Packing_Search</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_Packing_Search_Service_WS_Packing_Search_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Page/WS_Pallet_Detail">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_Pallet_Detail_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Page/WS_Pallet_Detail</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_Pallet_Detail_Service_WS_Pallet_Detail_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Page/WS_Pallet_Status">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_Pallet_Status_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Page/WS_Pallet_Status</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_Pallet_Status_Service_WS_Pallet_Status_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Page/WS_PO_Carton_Detail">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_PO_Carton_Detail_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Page/WS_PO_Carton_Detail</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_PO_Carton_Detail_Service_WS_PO_Carton_Detail_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Page/WS_PO_Item_To_Receive">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_PO_Item_To_Receive_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Page/WS_PO_Item_To_Receive</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_PO_Item_To_Receive_Service_WS_PO_Item_To_Receive_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Page/WS_PO_Pallet_Master">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_PO_Pallet_Master_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Page/WS_PO_Pallet_Master</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_PO_Pallet_Master_Service_WS_PO_Pallet_Master_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Page/WS_Print_Picked_Carton">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_Print_Picked_Carton_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Page/WS_Print_Picked_Carton</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_Print_Picked_Carton_Service_WS_Print_Picked_Carton_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Page/WS_Production_Packing_Detail">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_Production_Packing_Detail_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Page/WS_Production_Packing_Detail</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_Production_Packing_Detail_Service_WS_Production_Packing_Detail_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Page/WS_Product_Tray_Weight">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WSProductTrayWeightService\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Page/WS_Product_Tray_Weight</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WSProductTrayWeightService_WS_Product_Tray_Weight_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/Ws/Page/WS_Product_Weight_Detail">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\ProductWeightDetailService\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/Ws/Page/WS_Product_Weight_Detail</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_Product_Weight_Detail_Service_WS_Product_Weight_Detail_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Page/WS_Product_Wt_Request">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\ProducWeightRequestService\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Page/WS_Product_Wt_Request</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_Product_Wt_Request_Service_WS_Product_Wt_Request_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/Ws/Page/WS_Purchase_Line">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_Purchase_Line_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/Ws/Page/WS_Purchase_Line</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_Purchase_Line_Service_WS_Purchase_Line_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/Ws/Page/WS_Sales_Header">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_Sales_Header_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/Ws/Page/WS_Sales_Header</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_Sales_Header_Service_WS_Sales_Header_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/Ws/Page/WS_Sales_Line">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_Sales_Line_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/Ws/Page/WS_Sales_Line</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_Sales_Line_Service_WS_Sales_Line_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Page/WS_StockCount_Entry">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_StockCount_Entry_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Page/WS_StockCount_Entry</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_StockCount_Entry_Service_WS_StockCount_Entry_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Page/WS_StockCount_Submit">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_StockCount_Submit_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Page/WS_StockCount_Submit</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_StockCount_Submit_WS_StockCount_Submit_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Page/WS_StockTake">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_StockTake_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Page/WS_StockTake</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_StockTake_Service_WS_StockTake_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Page/WS_Transfer_Line">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_Transfer_Line_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Page/WS_Transfer_Line</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_Transfer_Line_Service_WS_Transfer_Line_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Page/WS_Transfer_Order">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_Transfer_Order_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Page/WS_Transfer_Order</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_Transfer_Order_Service_WS_Transfer_Order_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Page/WS_WH_ItemPick">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_WH_ItemPick_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Page/WS_WH_ItemPick</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_WH_ItemPick_Service_WS_WH_ItemPick_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/Page/WS_WH_Pick_List">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_WH_PickList_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/Page/WS_WH_Pick_List</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_WH_PickList_Service_WS_WH_Pick_List_Service</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9087/Nav9086/ws/SystemService">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\SystemService\</RelPath>
+      <UpdateFromURL>http://nav-2016:9087/Nav9086/ws/SystemService</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_SystemService_SystemService</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://nav-2016:9912/snorrefood9911/ws/Codeunit/WS_Codeunit">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WS_Codeunit_Service\</RelPath>
+      <UpdateFromURL>http://nav-2016:9912/snorrefood9911/ws/Codeunit/WS_Codeunit</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AsteriskSnorrefood_Service_WS_Codeunit_Service_WS_Codeunit</CachedSettingsPropName>
+    </WebReferenceUrl>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="PropertyChangedReference.txt" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

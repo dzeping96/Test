@@ -1,0 +1,105 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="AsteriskSnorrefood.Service.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="AsteriskSnorrefood_Service_WS_Codeunit_Service_WS_Codeunit" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9912/snorrefood9911/ws/ReplaceWithAPercentEncodedCompanyName/Codeunit/WS_Codeunit</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_Product_Weight_Detail_Service_WS_Product_Weight_Detail_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/Ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_Product_Weight_Detail</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_Product_Wt_Request_Service_WS_Product_Wt_Request_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_Product_Wt_Request</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WSProductTrayWeightService_WS_Product_Tray_Weight_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_Product_Tray_Weight</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_SystemService_SystemService" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/SystemService</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_WH_PickList_Service_WS_WH_Pick_List_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_WH_Pick_List</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_WH_ItemPick_Service_WS_WH_ItemPick_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_WH_ItemPick</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_SF_CU_Functions_Service_WS_SF_CU_Functions" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/Ws/ReplaceWithAPercentEncodedCompanyName/Codeunit/WS_SF_CU_Functions</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_ItemPickInsert_Service_WS_ItemPickInsert_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_ItemPickInsert</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_Fresh_Item_Service_WS_Fresh_Item_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_Fresh_Item</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_StockCount_Functions_Service_WS_StockCount_Functions" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Codeunit/WS_StockCount_Functions</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_StockCount_Entry_Service_WS_StockCount_Entry_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_StockCount_Entry</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_Pallet_Status_Service_WS_Pallet_Status_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_Pallet_Status</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_Pallet_Detail_Service_WS_Pallet_Detail_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_Pallet_Detail</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_StockCount_Submit_WS_StockCount_Submit_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_StockCount_Submit</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_PO_Item_To_Receive_Service_WS_PO_Item_To_Receive_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_PO_Item_To_Receive</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_PO_Carton_Detail_Service_WS_PO_Carton_Detail_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_PO_Carton_Detail</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_CU_PO_Integration_Service_WS_CU_PO_Integration" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Codeunit/WS_CU_PO_Integration</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_PO_Pallet_Master_Service_WS_PO_Pallet_Master_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_PO_Pallet_Master</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_StockTake_Service_WS_StockTake_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_StockTake</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_Packing_Search_Service_WS_Packing_Search_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/Ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_Packing_Search</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_Sales_Header_Service_WS_Sales_Header_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/Ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_Sales_Header</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_Sales_Line_Service_WS_Sales_Line_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/Ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_Sales_Line</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_Purchase_Line_Service_WS_Purchase_Line_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/Ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_Purchase_Line</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_Item_Ledger_Entry_Service_WS_Item_Ledger_Entry_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/Ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_Item_Ledger_Entry</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_Print_Picked_Carton_Service_WS_Print_Picked_Carton_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_Print_Picked_Carton</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_Packing_List_Detail_Service_WS_Packing_List_Detail_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/Ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_Packing_List_Detail</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_CU_AIO_Mgt_Service_WS_CU_AIO_Mgt" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Codeunit/WS_CU_AIO_Mgt</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_Hand_Over_Control_Service_WS_Hand_Over_Control_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_Hand_Over_Control</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_Production_Packing_Detail_Service_WS_Production_Packing_Detail_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_Production_Packing_Detail</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_Transfer_Order_Service_WS_Transfer_Order_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_Transfer_Order</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_Transfer_Line_Service_WS_Transfer_Line_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_Transfer_Line</Value>
+    </Setting>
+    <Setting Name="AsteriskSnorrefood_Service_WS_Location_Service_WS_Location_Service" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://nav-2016:9087/Nav9086/Ws/ReplaceWithAPercentEncodedCompanyName/Page/WS_Location</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

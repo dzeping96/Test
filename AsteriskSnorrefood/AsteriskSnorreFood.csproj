@@ -1,0 +1,518 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{74C17FE9-21E9-4B44-B5F6-A8A39A79517A}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>AsteriskSnorreFood</RootNamespace>
+    <AssemblyName>AsteriskSnorreFood</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ProjectTypeGuids>{60dc8134-eba5-43b8-bcc9-bb4bc16c2548};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <WarningLevel>4</WarningLevel>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>1</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <DebugSymbols>true</DebugSymbols>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>snorre_food.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>3C4230E3FEF81708CDDEE74C70D4F6348E34908D</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>AsteriskSnorreFood_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>false</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>Properties\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevExpress.Charts.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Office.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.PivotGrid.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Sparkline.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Utils.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Utils.v15.2.UI, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Xpf.Controls.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.Core.v15.2" />
+    <Reference Include="DevExpress.Data.v15.2" />
+    <Reference Include="DevExpress.Printing.v15.2.Core" />
+    <Reference Include="DevExpress.Mvvm.v15.2" />
+    <Reference Include="DevExpress.Xpf.Docking.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.Grid.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.Grid.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.Layout.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.LayoutControl.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.NavBar.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.Printing.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.Themes.DXStyle.v15.2" />
+    <Reference Include="DevExpress.Xpf.Themes.SnorreFood.v15.2, Version=15.2.9.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\DevExpress.Xpf.Themes.SnorreFood.v15.2.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraEditors.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraGauges.v15.2.Core, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPrinting.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraReports.v15.2, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v15.2.Extensions, Version=15.2.9.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="GalaSoft.MvvmLight, Version=5.3.0.19026, Culture=neutral, PublicKeyToken=e7570ab207bcb616, processorArchitecture=MSIL">
+      <HintPath>..\packages\MvvmLightLibs.5.3.0.0\lib\net45\GalaSoft.MvvmLight.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GalaSoft.MvvmLight.Extras, Version=5.3.0.19032, Culture=neutral, PublicKeyToken=669f0b5e8f868abf, processorArchitecture=MSIL">
+      <HintPath>..\packages\MvvmLightLibs.5.3.0.0\lib\net45\GalaSoft.MvvmLight.Extras.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GalaSoft.MvvmLight.Platform, Version=5.3.0.19032, Culture=neutral, PublicKeyToken=5f873c45e98af8a1, processorArchitecture=MSIL">
+      <HintPath>..\packages\MvvmLightLibs.5.3.0.0\lib\net45\GalaSoft.MvvmLight.Platform.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.Practices.ServiceLocation, Version=1.3.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\CommonServiceLocator.1.3\lib\portable-net4+sl5+netcore45+wpa81+wp8\Microsoft.Practices.ServiceLocation.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="netoaster, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\netoaster.1.0.8\lib\net40\netoaster.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web.Cors, Version=5.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNet.Cors.5.0.0\lib\net45\System.Web.Cors.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Interactivity, Version=4.5.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\MvvmLightLibs.5.3.0.0\lib\net45\System.Windows.Interactivity.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Xml" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Xaml">
+      <RequiredTargetFramework>4.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="WindowsBase" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+    <Compile Include="Common\Global.cs" />
+    <Compile Include="Common\PartialClasses.cs" />
+    <Compile Include="Common\PrinterUtility.cs" />
+    <Compile Include="Common\Utilities.cs" />
+    <Compile Include="Converter\Converters .cs" />
+    <Compile Include="dsCustomer.cs">
+      <DependentUpon>dsCustomer.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="dsCustomer.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsCustomer.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="dsTrayLabel.cs">
+      <DependentUpon>dsTrayLabel.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="dsTrayLabel.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsTrayLabel.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DXSplashScreen\SplashScreenView.xaml.cs">
+      <DependentUpon>SplashScreenView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Entity\User.cs" />
+    <Compile Include="ViewModels\BaseModel.cs" />
+    <Compile Include="ViewModels\OnlineItemViewModel.cs" />
+    <Compile Include="ViewModels\LookupItemBalanceModel.cs" />
+    <Compile Include="ViewModels\PickingNewLineModel.cs" />
+    <Compile Include="ViewModels\SalesOrderViewModel.cs" />
+    <Compile Include="ViewModels\PickingViewModel.cs" />
+    <Compile Include="ViewModels\ReprintPackedCartonViewModel.cs" />
+    <Compile Include="ViewModels\RemarksViewModel.cs" />
+    <Compile Include="ViewModels\RawMaterialViewModel.cs" />
+    <Compile Include="ViewModels\LoginViewModel.cs" />
+    <Compile Include="ViewModels\MainWindowViewModel.cs" />
+    <Compile Include="ViewModels\UnPackingViewModel.cs" />
+    <Compile Include="ViewModels\FreshItemViewModel.cs" />
+    <Compile Include="ViewModels\PackingViewModel.cs" />
+    <Compile Include="ViewModel\MainViewModel.cs" />
+    <Compile Include="ViewModel\ViewModelLocator.cs" />
+    <Compile Include="Views\OnlineItem.xaml.cs">
+      <DependentUpon>OnlineItem.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\LookupItemBalance.xaml.cs">
+      <DependentUpon>LookupItemBalance.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\PickingNewLine.xaml.cs">
+      <DependentUpon>PickingNewLine.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SalesOrder.xaml.cs">
+      <DependentUpon>SalesOrder.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Picking.xaml.cs">
+      <DependentUpon>Picking.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\RawMaterial.xaml.cs">
+      <DependentUpon>RawMaterial.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Login.xaml.cs">
+      <DependentUpon>Login.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\FreshItem.xaml.cs">
+      <DependentUpon>FreshItem.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Packing.xaml.cs">
+      <DependentUpon>Packing.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Remarks.xaml.cs">
+      <DependentUpon>Remarks.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ReprintPackedCarton.xaml.cs">
+      <DependentUpon>ReprintPackedCarton.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\UnPacking.xaml.cs">
+      <DependentUpon>UnPacking.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="xrPickingCartonLabel_Format2.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="xrPickingCartonLabel_Format2.Designer.cs">
+      <DependentUpon>xrPickingCartonLabel_Format2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="xrPickingCartonLabel_Format1.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="xrPickingCartonLabel_Format1.Designer.cs">
+      <DependentUpon>xrPickingCartonLabel_Format1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="xrPickingTotal.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="xrPickingTotal.Designer.cs">
+      <DependentUpon>xrPickingTotal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="xrProductionLine_Format1.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="xrProductionLine_Format1.Designer.cs">
+      <DependentUpon>xrProductionLine_Format1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="xrRawMaterial.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="xrRawMaterial.Designer.cs">
+      <DependentUpon>xrRawMaterial.cs</DependentUpon>
+    </Compile>
+    <Compile Include="xrCartonLabel_Format2.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="xrCartonLabel_Format2.Designer.cs">
+      <DependentUpon>xrCartonLabel_Format2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="xrCartonLabel_Format1.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="xrCartonLabel_Format1.Designer.cs">
+      <DependentUpon>xrCartonLabel_Format1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="xrCustomer.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="xrCustomer.Designer.cs">
+      <DependentUpon>xrCustomer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="xrProductionLine_Format2.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="xrProductionLine_Format2.Designer.cs">
+      <DependentUpon>xrProductionLine_Format2.cs</DependentUpon>
+    </Compile>
+    <Page Include="DXSplashScreen\SplashScreenView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="MainWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Compile Include="App.xaml.cs">
+      <DependentUpon>App.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="MainWindow.xaml.cs">
+      <DependentUpon>MainWindow.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Page Include="Views\OnlineItem.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\LookupItemBalance.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\PickingNewLine.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\SalesOrder.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\Picking.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\RawMaterial.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\Login.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Views\FreshItem.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\Packing.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\Remarks.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Views\ReprintPackedCarton.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Views\UnPacking.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="xrPickingCartonLabel_Format2.resx">
+      <DependentUpon>xrPickingCartonLabel_Format2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="xrPickingCartonLabel_Format1.resx">
+      <DependentUpon>xrPickingCartonLabel_Format1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="xrPickingTotal.resx">
+      <DependentUpon>xrPickingTotal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="xrProductionLine_Format1.resx">
+      <DependentUpon>xrProductionLine_Format1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="xrRawMaterial.resx">
+      <DependentUpon>xrRawMaterial.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="xrCartonLabel_Format2.resx">
+      <DependentUpon>xrCartonLabel_Format2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="xrCartonLabel_Format1.resx">
+      <DependentUpon>xrCartonLabel_Format1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="xrCustomer.resx">
+      <DependentUpon>xrCustomer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="xrProductionLine_Format2.resx">
+      <DependentUpon>xrProductionLine_Format2.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="AsteriskSnorreFood_TemporaryKey.pfx" />
+    <None Include="dsCustomer.xsc">
+      <DependentUpon>dsCustomer.xsd</DependentUpon>
+    </None>
+    <None Include="dsCustomer.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsCustomer.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="dsCustomer.xss">
+      <DependentUpon>dsCustomer.xsd</DependentUpon>
+    </None>
+    <None Include="dsTrayLabel.xsc">
+      <DependentUpon>dsTrayLabel.xsd</DependentUpon>
+    </None>
+    <None Include="dsTrayLabel.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsTrayLabel.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="dsTrayLabel.xss">
+      <DependentUpon>dsTrayLabel.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\app.manifest" />
+    <None Include="Properties\DataSources\AsteriskSnorrefood.Service.SalesOrderDetailService.SalesOrderDetail.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AsteriskSnorrefood.Service\AsteriskSnorrefood.Service.csproj">
+      <Project>{96ccde05-0a99-4144-a12f-25fe8b68c506}</Project>
+      <Name>AsteriskSnorrefood.Service</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\Checked.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="INotifyChanges.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="DXSplashScreen\Image.png" />
+    <Resource Include="DXSplashScreen\Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\Pack_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\Unpack_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\Printed_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\Unpack0_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\Pack0_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\Carton_0.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\Carton_Selected_0.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="snorre_food.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\snorre_food.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\Carton.png" />
+    <Resource Include="Images\Carton_Selected.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PreBuildEvent>
+    </PreBuildEvent>
+  </PropertyGroup>
+  <PropertyGroup>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

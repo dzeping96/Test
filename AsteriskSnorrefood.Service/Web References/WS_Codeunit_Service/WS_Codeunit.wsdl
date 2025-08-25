@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<definitions xmlns:tns="urn:microsoft-dynamics-schemas/codeunit/WS_Codeunit" targetNamespace="urn:microsoft-dynamics-schemas/codeunit/WS_Codeunit" xmlns="http://schemas.xmlsoap.org/wsdl/">
+  <types>
+    <schema elementFormDefault="qualified" targetNamespace="urn:microsoft-dynamics-schemas/codeunit/WS_Codeunit" xmlns="http://www.w3.org/2001/XMLSchema">
+      <element name="GetCartonID">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="GetCartonID_Result">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="return_value" type="string" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="GetCartonList">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="pProductionDate" type="date" />
+            <element minOccurs="1" maxOccurs="1" name="pCustNo" type="string" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="GetCartonList_Result">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="return_value" type="string" />
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+  </types>
+  <message name="GetCartonID">
+    <part name="parameters" element="tns:GetCartonID" />
+  </message>
+  <message name="GetCartonID_Result">
+    <part name="parameters" element="tns:GetCartonID_Result" />
+  </message>
+  <message name="GetCartonList">
+    <part name="parameters" element="tns:GetCartonList" />
+  </message>
+  <message name="GetCartonList_Result">
+    <part name="parameters" element="tns:GetCartonList_Result" />
+  </message>
+  <portType name="WS_Codeunit_Port">
+    <operation name="GetCartonID">
+      <input name="GetCartonID" message="tns:GetCartonID" />
+      <output name="GetCartonID_Result" message="tns:GetCartonID_Result" />
+    </operation>
+    <operation name="GetCartonList">
+      <input name="GetCartonList" message="tns:GetCartonList" />
+      <output name="GetCartonList_Result" message="tns:GetCartonList_Result" />
+    </operation>
+  </portType>
+  <binding name="WS_Codeunit_Binding" type="tns:WS_Codeunit_Port">
+    <binding transport="http://schemas.xmlsoap.org/soap/http" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+    <operation name="GetCartonID">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_Codeunit:GetCartonID" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="GetCartonID">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="GetCartonID_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="GetCartonList">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_Codeunit:GetCartonList" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="GetCartonList">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="GetCartonList_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+  </binding>
+  <service name="WS_Codeunit">
+    <port name="WS_Codeunit_Port" binding="tns:WS_Codeunit_Binding">
+      <address location="http://nav-2016:9912/snorrefood9911/ws/ReplaceWithAPercentEncodedCompanyName/Codeunit/WS_Codeunit" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+    </port>
+  </service>
+</definitions>

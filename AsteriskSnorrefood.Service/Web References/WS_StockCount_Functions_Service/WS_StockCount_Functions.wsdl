@@ -1,0 +1,407 @@
+<?xml version="1.0" encoding="utf-8"?>
+<definitions xmlns:tns="urn:microsoft-dynamics-schemas/codeunit/WS_StockCount_Functions" targetNamespace="urn:microsoft-dynamics-schemas/codeunit/WS_StockCount_Functions" xmlns="http://schemas.xmlsoap.org/wsdl/">
+  <types>
+    <schema elementFormDefault="qualified" targetNamespace="urn:microsoft-dynamics-schemas/codeunit/WS_StockCount_Functions" xmlns="http://www.w3.org/2001/XMLSchema">
+      <element name="GetStockTakeDoc">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="stockTakeUser" type="string" />
+            <element minOccurs="1" maxOccurs="1" name="stockCountDate" type="date" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="GetStockTakeDoc_Result">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="return_value" type="string" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="FreezeStockCount">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="laneNo" type="string" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="FreezeStockCount_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="ConsolidateStockCount">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="ConsolidateStockCount_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="UpdateCountByPallet">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="UpdateCountByPallet_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="UpdateCountByCarton">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="UpdateCountByCarton_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="ComputeVariance">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="ComputeVariance_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="FindWHSTCtrl">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="FindWHSTCtrl_Result">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="return_value" type="boolean" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="SetRecords">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="SetRecords_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="UpdateManualCountByCarton">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="UpdateManualCountByCarton_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="UpdatePhyCountSheet">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="UpdatePhyCountSheet_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="PostWHSTCtrl">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="PostWHSTCtrl_Result">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="return_value" type="boolean" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="UpdateCountByPalleta45old">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="UpdateCountByPalleta45old_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="ValidateLaneNo">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="pLaneNo" type="string" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="ValidateLaneNo_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+    </schema>
+  </types>
+  <message name="GetStockTakeDoc">
+    <part name="parameters" element="tns:GetStockTakeDoc" />
+  </message>
+  <message name="GetStockTakeDoc_Result">
+    <part name="parameters" element="tns:GetStockTakeDoc_Result" />
+  </message>
+  <message name="FreezeStockCount">
+    <part name="parameters" element="tns:FreezeStockCount" />
+  </message>
+  <message name="FreezeStockCount_Result">
+    <part name="parameters" element="tns:FreezeStockCount_Result" />
+  </message>
+  <message name="ConsolidateStockCount">
+    <part name="parameters" element="tns:ConsolidateStockCount" />
+  </message>
+  <message name="ConsolidateStockCount_Result">
+    <part name="parameters" element="tns:ConsolidateStockCount_Result" />
+  </message>
+  <message name="UpdateCountByPallet">
+    <part name="parameters" element="tns:UpdateCountByPallet" />
+  </message>
+  <message name="UpdateCountByPallet_Result">
+    <part name="parameters" element="tns:UpdateCountByPallet_Result" />
+  </message>
+  <message name="UpdateCountByCarton">
+    <part name="parameters" element="tns:UpdateCountByCarton" />
+  </message>
+  <message name="UpdateCountByCarton_Result">
+    <part name="parameters" element="tns:UpdateCountByCarton_Result" />
+  </message>
+  <message name="ComputeVariance">
+    <part name="parameters" element="tns:ComputeVariance" />
+  </message>
+  <message name="ComputeVariance_Result">
+    <part name="parameters" element="tns:ComputeVariance_Result" />
+  </message>
+  <message name="FindWHSTCtrl">
+    <part name="parameters" element="tns:FindWHSTCtrl" />
+  </message>
+  <message name="FindWHSTCtrl_Result">
+    <part name="parameters" element="tns:FindWHSTCtrl_Result" />
+  </message>
+  <message name="SetRecords">
+    <part name="parameters" element="tns:SetRecords" />
+  </message>
+  <message name="SetRecords_Result">
+    <part name="parameters" element="tns:SetRecords_Result" />
+  </message>
+  <message name="UpdateManualCountByCarton">
+    <part name="parameters" element="tns:UpdateManualCountByCarton" />
+  </message>
+  <message name="UpdateManualCountByCarton_Result">
+    <part name="parameters" element="tns:UpdateManualCountByCarton_Result" />
+  </message>
+  <message name="UpdatePhyCountSheet">
+    <part name="parameters" element="tns:UpdatePhyCountSheet" />
+  </message>
+  <message name="UpdatePhyCountSheet_Result">
+    <part name="parameters" element="tns:UpdatePhyCountSheet_Result" />
+  </message>
+  <message name="PostWHSTCtrl">
+    <part name="parameters" element="tns:PostWHSTCtrl" />
+  </message>
+  <message name="PostWHSTCtrl_Result">
+    <part name="parameters" element="tns:PostWHSTCtrl_Result" />
+  </message>
+  <message name="UpdateCountByPalleta45old">
+    <part name="parameters" element="tns:UpdateCountByPalleta45old" />
+  </message>
+  <message name="UpdateCountByPalleta45old_Result">
+    <part name="parameters" element="tns:UpdateCountByPalleta45old_Result" />
+  </message>
+  <message name="ValidateLaneNo">
+    <part name="parameters" element="tns:ValidateLaneNo" />
+  </message>
+  <message name="ValidateLaneNo_Result">
+    <part name="parameters" element="tns:ValidateLaneNo_Result" />
+  </message>
+  <portType name="WS_StockCount_Functions_Port">
+    <operation name="GetStockTakeDoc">
+      <input name="GetStockTakeDoc" message="tns:GetStockTakeDoc" />
+      <output name="GetStockTakeDoc_Result" message="tns:GetStockTakeDoc_Result" />
+    </operation>
+    <operation name="FreezeStockCount">
+      <input name="FreezeStockCount" message="tns:FreezeStockCount" />
+      <output name="FreezeStockCount_Result" message="tns:FreezeStockCount_Result" />
+    </operation>
+    <operation name="ConsolidateStockCount">
+      <input name="ConsolidateStockCount" message="tns:ConsolidateStockCount" />
+      <output name="ConsolidateStockCount_Result" message="tns:ConsolidateStockCount_Result" />
+    </operation>
+    <operation name="UpdateCountByPallet">
+      <input name="UpdateCountByPallet" message="tns:UpdateCountByPallet" />
+      <output name="UpdateCountByPallet_Result" message="tns:UpdateCountByPallet_Result" />
+    </operation>
+    <operation name="UpdateCountByCarton">
+      <input name="UpdateCountByCarton" message="tns:UpdateCountByCarton" />
+      <output name="UpdateCountByCarton_Result" message="tns:UpdateCountByCarton_Result" />
+    </operation>
+    <operation name="ComputeVariance">
+      <input name="ComputeVariance" message="tns:ComputeVariance" />
+      <output name="ComputeVariance_Result" message="tns:ComputeVariance_Result" />
+    </operation>
+    <operation name="FindWHSTCtrl">
+      <input name="FindWHSTCtrl" message="tns:FindWHSTCtrl" />
+      <output name="FindWHSTCtrl_Result" message="tns:FindWHSTCtrl_Result" />
+    </operation>
+    <operation name="SetRecords">
+      <input name="SetRecords" message="tns:SetRecords" />
+      <output name="SetRecords_Result" message="tns:SetRecords_Result" />
+    </operation>
+    <operation name="UpdateManualCountByCarton">
+      <input name="UpdateManualCountByCarton" message="tns:UpdateManualCountByCarton" />
+      <output name="UpdateManualCountByCarton_Result" message="tns:UpdateManualCountByCarton_Result" />
+    </operation>
+    <operation name="UpdatePhyCountSheet">
+      <input name="UpdatePhyCountSheet" message="tns:UpdatePhyCountSheet" />
+      <output name="UpdatePhyCountSheet_Result" message="tns:UpdatePhyCountSheet_Result" />
+    </operation>
+    <operation name="PostWHSTCtrl">
+      <input name="PostWHSTCtrl" message="tns:PostWHSTCtrl" />
+      <output name="PostWHSTCtrl_Result" message="tns:PostWHSTCtrl_Result" />
+    </operation>
+    <operation name="UpdateCountByPalleta45old">
+      <input name="UpdateCountByPalleta45old" message="tns:UpdateCountByPalleta45old" />
+      <output name="UpdateCountByPalleta45old_Result" message="tns:UpdateCountByPalleta45old_Result" />
+    </operation>
+    <operation name="ValidateLaneNo">
+      <input name="ValidateLaneNo" message="tns:ValidateLaneNo" />
+      <output name="ValidateLaneNo_Result" message="tns:ValidateLaneNo_Result" />
+    </operation>
+  </portType>
+  <binding name="WS_StockCount_Functions_Binding" type="tns:WS_StockCount_Functions_Port">
+    <binding transport="http://schemas.xmlsoap.org/soap/http" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+    <operation name="GetStockTakeDoc">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_StockCount_Functions:GetStockTakeDoc" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="GetStockTakeDoc">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="GetStockTakeDoc_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="FreezeStockCount">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_StockCount_Functions:FreezeStockCount" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="FreezeStockCount">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="FreezeStockCount_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="ConsolidateStockCount">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_StockCount_Functions:ConsolidateStockCount" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="ConsolidateStockCount">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="ConsolidateStockCount_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="UpdateCountByPallet">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_StockCount_Functions:UpdateCountByPallet" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="UpdateCountByPallet">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="UpdateCountByPallet_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="UpdateCountByCarton">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_StockCount_Functions:UpdateCountByCarton" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="UpdateCountByCarton">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="UpdateCountByCarton_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="ComputeVariance">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_StockCount_Functions:ComputeVariance" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="ComputeVariance">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="ComputeVariance_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="FindWHSTCtrl">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_StockCount_Functions:FindWHSTCtrl" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="FindWHSTCtrl">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="FindWHSTCtrl_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="SetRecords">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_StockCount_Functions:SetRecords" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="SetRecords">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="SetRecords_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="UpdateManualCountByCarton">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_StockCount_Functions:UpdateManualCountByCarton" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="UpdateManualCountByCarton">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="UpdateManualCountByCarton_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="UpdatePhyCountSheet">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_StockCount_Functions:UpdatePhyCountSheet" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="UpdatePhyCountSheet">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="UpdatePhyCountSheet_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="PostWHSTCtrl">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_StockCount_Functions:PostWHSTCtrl" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="PostWHSTCtrl">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="PostWHSTCtrl_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="UpdateCountByPalleta45old">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_StockCount_Functions:UpdateCountByPalleta45old" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="UpdateCountByPalleta45old">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="UpdateCountByPalleta45old_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="ValidateLaneNo">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_StockCount_Functions:ValidateLaneNo" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="ValidateLaneNo">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="ValidateLaneNo_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+  </binding>
+  <service name="WS_StockCount_Functions">
+    <port name="WS_StockCount_Functions_Port" binding="tns:WS_StockCount_Functions_Binding">
+      <address location="http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Codeunit/WS_StockCount_Functions" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+    </port>
+  </service>
+</definitions>

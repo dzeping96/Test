@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<definitions xmlns:tns="urn:microsoft-dynamics-schemas/codeunit/WS_CU_PO_Integration" targetNamespace="urn:microsoft-dynamics-schemas/codeunit/WS_CU_PO_Integration" xmlns="http://schemas.xmlsoap.org/wsdl/">
+  <types>
+    <schema elementFormDefault="qualified" targetNamespace="urn:microsoft-dynamics-schemas/codeunit/WS_CU_PO_Integration" xmlns="http://www.w3.org/2001/XMLSchema">
+      <element name="GenPdtPallet">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="pONo" type="string" />
+            <element minOccurs="1" maxOccurs="1" name="itemNo" type="string" />
+            <element minOccurs="1" maxOccurs="1" name="itemPallet" type="int" />
+            <element minOccurs="1" maxOccurs="1" name="navPallet" type="string" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="GenPdtPallet_Result">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="itemPallet" type="int" />
+            <element minOccurs="1" maxOccurs="1" name="navPallet" type="string" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="TestWebService">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+      <element name="TestWebService_Result">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="return_value" type="string" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="GenPdtPallet_Old">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="pONo" type="string" />
+            <element minOccurs="1" maxOccurs="1" name="itemNo" type="string" />
+            <element minOccurs="1" maxOccurs="1" name="itemPallet" type="int" />
+            <element minOccurs="1" maxOccurs="1" name="navPallet" type="string" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="GenPdtPallet_Old_Result">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="itemPallet" type="int" />
+            <element minOccurs="1" maxOccurs="1" name="navPallet" type="string" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="GetNextLotNoSeq">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="pLotNo" type="string" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="GetNextLotNoSeq_Result">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="return_value" type="int" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="PrintPalletLabel">
+        <complexType>
+          <sequence>
+            <element minOccurs="1" maxOccurs="1" name="pPalletNo" type="string" />
+          </sequence>
+        </complexType>
+      </element>
+      <element name="PrintPalletLabel_Result">
+        <complexType>
+          <sequence />
+        </complexType>
+      </element>
+    </schema>
+  </types>
+  <message name="GenPdtPallet">
+    <part name="parameters" element="tns:GenPdtPallet" />
+  </message>
+  <message name="GenPdtPallet_Result">
+    <part name="parameters" element="tns:GenPdtPallet_Result" />
+  </message>
+  <message name="TestWebService">
+    <part name="parameters" element="tns:TestWebService" />
+  </message>
+  <message name="TestWebService_Result">
+    <part name="parameters" element="tns:TestWebService_Result" />
+  </message>
+  <message name="GenPdtPallet_Old">
+    <part name="parameters" element="tns:GenPdtPallet_Old" />
+  </message>
+  <message name="GenPdtPallet_Old_Result">
+    <part name="parameters" element="tns:GenPdtPallet_Old_Result" />
+  </message>
+  <message name="GetNextLotNoSeq">
+    <part name="parameters" element="tns:GetNextLotNoSeq" />
+  </message>
+  <message name="GetNextLotNoSeq_Result">
+    <part name="parameters" element="tns:GetNextLotNoSeq_Result" />
+  </message>
+  <message name="PrintPalletLabel">
+    <part name="parameters" element="tns:PrintPalletLabel" />
+  </message>
+  <message name="PrintPalletLabel_Result">
+    <part name="parameters" element="tns:PrintPalletLabel_Result" />
+  </message>
+  <portType name="WS_CU_PO_Integration_Port">
+    <operation name="GenPdtPallet">
+      <input name="GenPdtPallet" message="tns:GenPdtPallet" />
+      <output name="GenPdtPallet_Result" message="tns:GenPdtPallet_Result" />
+    </operation>
+    <operation name="TestWebService">
+      <input name="TestWebService" message="tns:TestWebService" />
+      <output name="TestWebService_Result" message="tns:TestWebService_Result" />
+    </operation>
+    <operation name="GenPdtPallet_Old">
+      <input name="GenPdtPallet_Old" message="tns:GenPdtPallet_Old" />
+      <output name="GenPdtPallet_Old_Result" message="tns:GenPdtPallet_Old_Result" />
+    </operation>
+    <operation name="GetNextLotNoSeq">
+      <input name="GetNextLotNoSeq" message="tns:GetNextLotNoSeq" />
+      <output name="GetNextLotNoSeq_Result" message="tns:GetNextLotNoSeq_Result" />
+    </operation>
+    <operation name="PrintPalletLabel">
+      <input name="PrintPalletLabel" message="tns:PrintPalletLabel" />
+      <output name="PrintPalletLabel_Result" message="tns:PrintPalletLabel_Result" />
+    </operation>
+  </portType>
+  <binding name="WS_CU_PO_Integration_Binding" type="tns:WS_CU_PO_Integration_Port">
+    <binding transport="http://schemas.xmlsoap.org/soap/http" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+    <operation name="GenPdtPallet">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_CU_PO_Integration:GenPdtPallet" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="GenPdtPallet">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="GenPdtPallet_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="TestWebService">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_CU_PO_Integration:TestWebService" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="TestWebService">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="TestWebService_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="GenPdtPallet_Old">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_CU_PO_Integration:GenPdtPallet_Old" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="GenPdtPallet_Old">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="GenPdtPallet_Old_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="GetNextLotNoSeq">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_CU_PO_Integration:GetNextLotNoSeq" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="GetNextLotNoSeq">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="GetNextLotNoSeq_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+    <operation name="PrintPalletLabel">
+      <operation soapAction="urn:microsoft-dynamics-schemas/codeunit/WS_CU_PO_Integration:PrintPalletLabel" style="document" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      <input name="PrintPalletLabel">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </input>
+      <output name="PrintPalletLabel_Result">
+        <body use="literal" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+      </output>
+    </operation>
+  </binding>
+  <service name="WS_CU_PO_Integration">
+    <port name="WS_CU_PO_Integration_Port" binding="tns:WS_CU_PO_Integration_Binding">
+      <address location="http://nav-2016:9087/Nav9086/ws/ReplaceWithAPercentEncodedCompanyName/Codeunit/WS_CU_PO_Integration" xmlns="http://schemas.xmlsoap.org/wsdl/soap/" />
+    </port>
+  </service>
+</definitions>

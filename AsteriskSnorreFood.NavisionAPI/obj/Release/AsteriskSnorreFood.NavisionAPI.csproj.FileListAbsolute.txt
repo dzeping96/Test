@@ -1,0 +1,189 @@
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\ApplicationInsights.config
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\csc.exe
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\vbc.exe
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\VBCSCompiler.exe
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\AsteriskSnorreFood.NavisionAPI.dll.config
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\AsteriskSnorreFood.NavisionAPI.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\AsteriskSnorreFood.NavisionAPI.pdb
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Antlr3.Runtime.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\AsteriskSnorrefood.Service.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\EntityFramework.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\EntityFramework.SqlServer.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AI.Agent.Intercept.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AI.DependencyCollector.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AI.PerfCounterCollector.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AI.ServerTelemetryChannel.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AI.Web.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AI.WindowsServer.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.ApplicationInsights.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AspNet.Identity.Core.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AspNet.Identity.Owin.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.Cookies.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.Facebook.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.Google.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.OAuth.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.Twitter.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Newtonsoft.Json.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Owin.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Net.Http.Formatting.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Helpers.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Http.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Http.Owin.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Http.WebHost.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Mvc.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Optimization.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Razor.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.WebPages.Deployment.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.WebPages.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.WebPages.Razor.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\WebGrease.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\AsteriskSnorrefood.Service.pdb
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AI.DependencyCollector.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AI.ServerTelemetryChannel.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AI.Web.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AI.WindowsServer.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.ApplicationInsights.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Newtonsoft.Json.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Net.Http.Formatting.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Helpers.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Http.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Http.WebHost.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Mvc.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Optimization.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Razor.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.WebPages.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.WebPages.Deployment.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.WebPages.Razor.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Antlr3.Runtime.pdb
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\EntityFramework.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\EntityFramework.SqlServer.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AspNet.Identity.Core.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AspNet.Identity.Owin.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.Facebook.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.Cookies.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.OAuth.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.Google.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.Twitter.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Http.Owin.xml
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\AsteriskSnorrefood.Service.XmlSerializers.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\obj\Release\AsteriskSnorreFood.NavisionAPI.csprojResolveAssemblyReference.cache
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\obj\Release\AsteriskSnorreFood.NavisionAPI.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\obj\Release\AsteriskSnorreFood.NavisionAPI.pdb
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\ApplicationInsights.config
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\csc.exe
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\System.Collections.Immutable.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\System.Reflection.Metadata.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\vbc.exe
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\VBCSCompiler.exe
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\roslyn\VBCSCompiler.exe.config
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\AsteriskSnorreFood.NavisionAPI.dll.config
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\AsteriskSnorreFood.NavisionAPI.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\AsteriskSnorreFood.NavisionAPI.pdb
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Antlr3.Runtime.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\AsteriskSnorrefood.Service.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\EntityFramework.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\EntityFramework.SqlServer.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AI.Agent.Intercept.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AI.DependencyCollector.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AI.PerfCounterCollector.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AI.ServerTelemetryChannel.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AI.Web.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AI.WindowsServer.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.ApplicationInsights.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AspNet.Identity.Core.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AspNet.Identity.Owin.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.Cookies.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.Facebook.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.Google.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.OAuth.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.Twitter.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Web.Infrastructure.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Newtonsoft.Json.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Owin.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Net.Http.Formatting.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Helpers.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Http.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Http.Owin.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Http.WebHost.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Mvc.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Optimization.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Razor.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.WebPages.Deployment.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.WebPages.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.WebPages.Razor.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\WebGrease.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\AsteriskSnorrefood.Service.pdb
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\AsteriskSnorrefood.Service.dll.config
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AI.DependencyCollector.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AI.ServerTelemetryChannel.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AI.Web.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AI.WindowsServer.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.ApplicationInsights.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Newtonsoft.Json.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Net.Http.Formatting.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Http.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Http.WebHost.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Helpers.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Mvc.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Optimization.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Razor.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.WebPages.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.WebPages.Deployment.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.WebPages.Razor.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Antlr3.Runtime.pdb
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\EntityFramework.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\EntityFramework.SqlServer.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AspNet.Identity.Core.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AspNet.Identity.Owin.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.Facebook.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.Cookies.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.OAuth.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.Google.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.Twitter.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\System.Web.Http.Owin.xml
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\bin\AsteriskSnorrefood.Service.XmlSerializers.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\obj\Release\AsteriskSnorreFood.NavisionAPI.csprojAssemblyReference.cache
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\obj\Release\AsteriskSnorreFood.NavisionAPI.csproj.CoreCompileInputs.cache
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\obj\Release\AsteriskSnorreFood.NavisionAPI.csproj.CopyComplete
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\obj\Release\AsteriskSnorreFood.NavisionAPI.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorreFood.NavisionAPI\obj\Release\AsteriskSnorreFood.NavisionAPI.pdb

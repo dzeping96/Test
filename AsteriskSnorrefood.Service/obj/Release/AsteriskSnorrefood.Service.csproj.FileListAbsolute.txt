@@ -1,0 +1,17 @@
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Release\AsteriskSnorrefood.Service.dll.config
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Release\AsteriskSnorrefood.Service.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Release\AsteriskSnorrefood.Service.XmlSerializers.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Release\AsteriskSnorrefood.Service.pdb
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Release\AsteriskSnorrefood.Service.csprojResolveAssemblyReference.cache
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Release\AsteriskSnorrefood.Service.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Release\AsteriskSnorrefood.Service.pdb
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Release\AsteriskSnorrefood.Service.XmlSerializers.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Release\AsteriskSnorrefood.Service.dll.config
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Release\AsteriskSnorrefood.Service.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Release\AsteriskSnorrefood.Service.XmlSerializers.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Release\AsteriskSnorrefood.Service.pdb
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Release\AsteriskSnorrefood.Service.csproj.CoreCompileInputs.cache
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Release\AsteriskSnorrefood.Service.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Release\AsteriskSnorrefood.Service.pdb
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Release\AsteriskSnorrefood.Service.XmlSerializers.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Release\AsteriskSnorrefood.Service.csprojAssemblyReference.cache

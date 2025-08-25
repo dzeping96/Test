@@ -1,0 +1,35 @@
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\AsteriskSnowfood\AsteriskSnorrefood.Service\bin\Debug\AsteriskSnorrefood.Service.dll.config
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\AsteriskSnowfood\AsteriskSnorrefood.Service\bin\Debug\AsteriskSnorrefood.Service.dll
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\AsteriskSnowfood\AsteriskSnorrefood.Service\bin\Debug\AsteriskSnorrefood.Service.pdb
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\AsteriskSnowfood\AsteriskSnorrefood.Service\obj\Debug\AsteriskSnorrefood.Service.dll
+C:\Users\asterisk\Documents\Visual Studio 2015\Projects\DXApplication1\AsteriskSnowfood\AsteriskSnorrefood.Service\obj\Debug\AsteriskSnorrefood.Service.pdb
+D:\TFS\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Debug\AsteriskSnorrefood.Service.dll.config
+D:\TFS\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Debug\AsteriskSnorrefood.Service.dll
+D:\TFS\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Debug\AsteriskSnorrefood.Service.pdb
+D:\TFS\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Debug\AsteriskSnorrefood.Service.dll
+D:\TFS\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Debug\AsteriskSnorrefood.Service.pdb
+D:\TFS\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Debug\AsteriskSnorrefood.Service.csprojResolveAssemblyReference.cache
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Debug\AsteriskSnorrefood.Service.dll.config
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Debug\AsteriskSnorrefood.Service.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Debug\AsteriskSnorrefood.Service.pdb
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Debug\AsteriskSnorrefood.Service.dll
+C:\Users\asterisk\Google Drive\Asterisk\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Debug\AsteriskSnorrefood.Service.pdb
+D:\SVN\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Debug\AsteriskSnorrefood.Service.dll.config
+D:\SVN\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Debug\AsteriskSnorrefood.Service.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Debug\AsteriskSnorrefood.Service.pdb
+D:\SVN\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Debug\AsteriskSnorrefood.Service.dll
+D:\SVN\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Debug\AsteriskSnorrefood.Service.pdb
+D:\SVN\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Debug\AsteriskSnorrefood.Service.csprojResolveAssemblyReference.cache
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Debug\AsteriskSnorrefood.Service.dll.config
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Debug\AsteriskSnorrefood.Service.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Debug\AsteriskSnorrefood.Service.pdb
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Debug\AsteriskSnorrefood.Service.dll
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Debug\AsteriskSnorrefood.Service.pdb
+D:\SVN_Working_Copy\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Debug\AsteriskSnorrefood.Service.csprojResolveAssemblyReference.cache
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Debug\AsteriskSnorrefood.Service.dll.config
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Debug\AsteriskSnorrefood.Service.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorrefood.Service\bin\Debug\AsteriskSnorrefood.Service.pdb
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Debug\AsteriskSnorrefood.Service.csprojAssemblyReference.cache
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Debug\AsteriskSnorrefood.Service.csproj.CoreCompileInputs.cache
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Debug\AsteriskSnorrefood.Service.dll
+D:\Dotnet\AsteriskSnorreFood\AsteriskSnorrefood.Service\obj\Debug\AsteriskSnorrefood.Service.pdb

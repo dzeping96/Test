@@ -1,0 +1,36 @@
+﻿<UserControl x:Class="AsteriskSnorreFood.Views.Remarks"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:dx="http://schemas.devexpress.com/winfx/2008/xaml/core"
+             xmlns:dxd="http://schemas.devexpress.com/winfx/2008/xaml/docking"
+             xmlns:dxwui="http://schemas.devexpress.com/winfx/2008/xaml/windowsui"  
+             xmlns:dxlc="http://schemas.devexpress.com/winfx/2008/xaml/layoutcontrol"
+             mc:Ignorable="d"
+             d:DesignHeight="300" d:DesignWidth="300">
+
+    <!--<UserControl.CommandBindings>
+        <CommandBinding Command="Close" Executed="OnCloseExecuted" />
+    </UserControl.CommandBindings>
+    <UserControl.InputBindings>
+        <KeyBinding Command="Close" Key="Esc" />
+    </UserControl.InputBindings>-->
+
+    <dx:LoadingDecorator>
+        <dxd:DockLayoutManager FocusManager.FocusedElement="{Binding ElementName=RemarksTextBox}" AllowDrop="False" AllowAeroSnap="False" AllowCustomization="False" AllowDockItemRename="False"
+                           AllowDocumentSelector="False" AllowLayoutItemRename="False" AllowMergingAutoHidePanels="False"   > 
+            <dxd:LayoutGroup HorizontalAlignment="Stretch">
+                <dxd:LayoutGroup Orientation="Vertical" >
+                    <dxd:LayoutGroup Orientation="Vertical" ItemHeight="10*" AllowDrag="False"  >
+                        <dxd:LayoutPanel AllowSizing="False" ItemHeight="7*"  ShowCaption="False"  ShowBorder="False"   ShowCloseButton="False"  ShowCollapseButton="False" ShowPinButton="False">
+                            <TextBox TextWrapping="Wrap" Name="RemarksTextBox" Text="{Binding Remarks,   NotifyOnValidationError=True,    UpdateSourceTrigger=PropertyChanged, ValidatesOnDataErrors=True, NotifyOnSourceUpdated=True}" VerticalScrollBarVisibility="Auto"  IsReadOnly="True"  AcceptsReturn="True"  />
+                        </dxd:LayoutPanel> 
+                    </dxd:LayoutGroup>
+                </dxd:LayoutGroup>
+
+            </dxd:LayoutGroup>
+
+        </dxd:DockLayoutManager>
+    </dx:LoadingDecorator>
+</UserControl>
